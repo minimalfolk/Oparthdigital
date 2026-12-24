@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Favicon & Brand Icons -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#070709" />
+
+    <!-- Primary Search Engine SEO Meta Tags -->
+    <title>Oparth Digital ✦ — Your Online Growth Partner | Digital Marketing & App Development</title>
+    <meta name="title" content="Oparth Digital ✦ — Your Online Growth Partner" />
+    <meta name="description" content="Oparth Digital is a full-service digital marketing, SEO, website design, app development & brand growth agency founded by Paritosh Aman. Try our free Local SEO Scorecard & Ad ROI Calculator." />
+    <meta name="keywords" content="Oparth Digital, Paritosh Aman, digital marketing agency, SEO optimization, Local SEO, free SEO audit tool, ad ROI calculator, website design, mobile app development, social media marketing, Bihar digital marketing" />
+    <meta name="author" content="Paritosh Aman — Oparth Digital" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href="https://oparthdigital.com/" />
+
+    <!-- Open Graph / WhatsApp Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Oparth Digital ✦" />
+    <meta property="og:url" content="https://oparthdigital.com/" />
+    <meta property="og:title" content="Oparth Digital ✦ — Your Online Growth Partner" />
+    <meta property="og:description" content="Full-service digital marketing, SEO, website design, app development & business growth agency. Test your business with our free Local SEO Scorecard & ROI Calculator." />
+
+    <!-- Structured Data / JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Oparth Digital",
+      "alternateName": "Oparth Digital ✦",
+      "url": "https://oparthdigital.com/",
+      "description": "Full-service digital marketing, SEO, website design, mobile app development & organic brand growth agency founded by Paritosh Aman.",
+      "telephone": "+91-7667933664",
+      "email": "paritosh10aman@gmail.com",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "Bihar",
+        "addressCountry": "IN"
+      },
+      "founders": [
+        {
+          "@type": "Person",
+          "name": "Paritosh Aman",
+          "jobTitle": "Founder"
+        }
+      ]
+    }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Plus Jakarta Sans', 'sans-serif'],
+              serif: ['Instrument Serif', 'serif'],
+            },
+            colors: {
+              brand: {
+                400: '#818cf8',
+                500: '#6366f1',
+                600: '#4f46e5',
+              },
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      .glass-card {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(12px);
+      }
+      .glow-bg {
+        background: radial-gradient(circle at 50% 0%, rgba(99, 102, 241, 0.16) 0%, rgba(7, 7, 9, 0) 60%);
+      }
+      /* Smooth Accordion */
+      .faq-content {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+      }
+      .faq-item.open .faq-content {
+        max-height: 220px;
+      }
+      .faq-item.open .faq-icon {
+        transform: rotate(45deg);
+      }
+      /* Custom Range Slider */
+      input[type="range"] {
+        accent-color: #6366f1;
+      }
+    </style>
+  </head>
+
+  <body class="bg-[#070709] text-gray-100 antialiased selection:bg-brand-500 selection:text-white overflow-x-hidden font-sans">
+
+    <!-- Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-[#070709]/85 backdrop-blur-md">
+      <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+        <a href="#home" class="text-lg font-bold tracking-tight flex items-center gap-1.5">
+          <span>Oparth Digital</span>
+          <span class="text-brand-400">✦</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-6 text-sm text-gray-300">
+          <a href="#home" class="hover:text-white transition">Home</a>
+          <a href="#services" class="hover:text-white transition">Services</a>
+          <a href="#free-tools" class="text-brand-400 hover:text-white transition font-medium">Free Tools</a>
+          <a href="#why-us" class="hover:text-white transition">Why Us</a>
+          <a href="#process" class="hover:text-white transition">Process</a>
+          <a href="#founder" class="hover:text-white transition">About</a>
+          <a href="#faq" class="hover:text-white transition">FAQ</a>
+        </nav>
+
+        <!-- Desktop CTA + Mobile Hamburger -->
+        <div class="flex items-center gap-3">
+          <a href="tel:+917667933664" class="hidden sm:inline-flex px-4 py-2 rounded-full bg-white text-[#070709] text-xs font-semibold hover:bg-gray-200 transition">
+            Call Now
+          </a>
+          <button id="menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg border border-white/10 bg-white/5 text-gray-200 hover:bg-white/10 transition">
+            <svg id="icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Hamburger Dropdown Menu -->
+      <div id="mobile-menu" class="hidden md:hidden border-t border-white/10 bg-[#0b0b0f]/95 backdrop-blur-xl px-5 py-5 space-y-3">
+        <a href="#home" class="mobile-link block py-2 text-sm text-gray-200 border-b border-white/5 hover:text-brand-400">Home</a>
+        <a href="#services" class="mobile-link block py-2 text-sm text-gray-200 border-b border-white/5 hover:text-brand-400">Services</a>
+        <a href="#free-tools" class="mobile-link block py-2 text-sm text-brand-400 font-semibold border-b border-white/5 hover:text-white">Free Growth Tools ✦</a>
+        <a href="#why-us" class="mobile-link block py-2 text-sm text-gray-200 border-b border-white/5 hover:text-brand-400">Why Choose Us</a>
+        <a href="#process" class="mobile-link block py-2 text-sm text-gray-200 border-b border-white/5 hover:text-brand-400">Our Process</a>
+        <a href="#founder" class="mobile-link block py-2 text-sm text-gray-200 border-b border-white/5 hover:text-brand-400">Founder & About</a>
+        <a href="#faq" class="mobile-link block py-2 text-sm text-gray-200 border-b border-white/5 hover:text-brand-400">FAQ</a>
+        <a href="#contact" class="mobile-link block py-2 text-sm text-gray-200 hover:text-brand-400">Contact & Inquiry</a>
+
+        <div class="pt-3 grid grid-cols-2 gap-3">
+          <a href="tel:+917667933664" class="text-center py-2.5 rounded-full bg-white text-[#070709] text-xs font-semibold">Call Now</a>
+          <a href="https://wa.me/917667933664?text=Hi%20Paritosh%2C%20I%20want%20to%20inquire%20about%20Oparth%20Digital." target="_blank" rel="noopener noreferrer" class="text-center py-2.5 rounded-full bg-brand-500 text-white text-xs font-semibold">WhatsApp</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 md:pt-44 md:pb-28 px-5 glow-bg">
+      <div class="max-w-4xl mx-auto text-center">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-white/10 bg-white/5 text-xs text-gray-300 mb-6">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>Accepting New Client Projects</span>
+        </div>
+
+        <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight leading-[1.08] mb-6">
+          Building High-Converting
+          <span class="font-serif italic font-normal text-brand-400 block sm:inline">Digital Ecosystems</span>
+        </h1>
+
+        <p class="text-gray-400 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed mb-10">
+          <strong class="text-gray-200">Oparth Digital</strong> is your online growth partner for SEO, social media marketing, paid ads, high-speed websites, and mobile apps engineered to turn attention into revenue.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="#free-tools" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-brand-500 hover:bg-brand-600 text-white font-semibold text-sm transition shadow-lg shadow-brand-500/25">
+            Try Free Growth Tools
+          </a>
+          <a href="tel:+917667933664" class="w-full sm:w-auto px-7 py-3.5 rounded-full border border-white/15 bg-white/5 hover:bg-white/10 text-gray-100 font-semibold text-sm transition">
+            +91 76679 33664
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights Strip -->
+    <section class="border-y border-white/10 bg-white/[0.015] py-8 px-5">
+      <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div>
+          <p class="text-2xl sm:text-3xl font-bold text-white">SEO + Ads</p>
+          <p class="text-xs sm:text-sm text-gray-400 mt-1">Full-Funnel Acquisition</p>
+        </div>
+        <div>
+          <p class="text-2xl sm:text-3xl font-bold text-white">Web & Apps</p>
+          <p class="text-xs sm:text-sm text-gray-400 mt-1">Fast, Modern Builds</p>
+        </div>
+        <div>
+          <p class="text-2xl sm:text-3xl font-bold text-white">ROI-First</p>
+          <p class="text-xs sm:text-sm text-gray-400 mt-1">Measurable Growth</p>
+        </div>
+        <div>
+          <p class="text-2xl sm:text-3xl font-bold text-white">Direct</p>
+          <p class="text-xs sm:text-sm text-gray-400 mt-1">Founder-Led Support</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Free Interactive Tools Section -->
+    <section id="free-tools" class="py-20 md:py-28 px-5 border-b border-white/10 bg-white/[0.01]">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <p class="text-xs uppercase tracking-widest text-brand-400 font-semibold mb-3">Free Agency Tools</p>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-3">
+            Audit your growth in <span class="font-serif italic font-normal text-brand-400">seconds</span>
+          </h2>
+          <p class="text-sm sm:text-base text-gray-400">Use our free self-audit scorecard or estimate your paid ad returns before spending a single rupee.</p>
+        </div>
+
+        <!-- Tool Switcher Tabs -->
+        <div class="flex justify-center mb-8">
+          <div class="inline-flex p-1 rounded-full border border-white/10 bg-white/5">
+            <button id="tab-seo" class="tool-tab px-5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-brand-500 text-white transition">
+              Local SEO Scorecard
+            </button>
+            <button id="tab-roi" class="tool-tab px-5 py-2 rounded-full text-xs sm:text-sm font-semibold text-gray-300 hover:text-white transition">
+              Ad ROI Calculator
+            </button>
+          </div>
+        </div>
+
+        <!-- Tool 1: Local SEO Scorecard -->
+        <div id="panel-seo" class="glass-card rounded-3xl p-6 sm:p-9">
+          <div class="mb-6">
+            <label class="block text-xs text-gray-400 mb-1.5">Your Business Name (optional)</label>
+            <input id="seo-biz-name" type="text" placeholder="e.g. Royal Coaching Patna" class="w-full sm:max-w-sm px-4 py-2.5 rounded-xl bg-white/5 border border-white/10 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-brand-500" />
+          </div>
+
+          <p class="text-xs uppercase tracking-wider text-gray-400 font-semibold mb-4">Check everything your business currently has:</p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
+            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
+              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="15" />
+              <span class="text-sm text-gray-200">Verified Google Business Profile (Maps)</span>
+            </label>
+            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
+              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="15" />
+              <span class="text-sm text-gray-200">20+ recent positive Google Reviews</span>
+            </label>
+            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
+              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="15" />
+              <span class="text-sm text-gray-200">Fast, mobile-friendly website</span>
+            </label>
+            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
+              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="15" />
+              <span class="text-sm text-gray-200">Clear Call & WhatsApp inquiry buttons</span>
+            </label>
+            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
+              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="10" />
+              <span class="text-sm text-gray-200">Page titles optimized for local city keywords</span>
+            </label>
+            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
+              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="10" />
+              <span class="text-sm text-gray-200">Weekly Instagram Reels / YouTube Shorts</span>
+            </label>
+            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
+              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="10" />
+              <span class="text-sm text-gray-200">Active Meta or Google Ads campaign</span>
+            </label>
+            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
+              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="10" />
+              <span class="text-sm text-gray-200">Lead tracking / monthly performance reports</span>
+            </label>
+          </div>
+
+          <div class="p-6 rounded-2xl border border-white/10 bg-[#0b0b0f] flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div class="text-center sm:text-left">
+              <p class="text-xs uppercase tracking-wider text-gray-400">Your Digital Score</p>
+              <div class="flex items-baseline justify-center sm:justify-start gap-1 mt-1">
+                <span id="seo-score-num" class="text-4xl sm:text-5xl font-extrabold text-brand-400">0</span>
+                <span class="text-gray-500 text-lg font-bold">/ 100</span>
+              </div>
+              <p id="seo-score-verdict" class="text-sm text-gray-300 mt-1">Check the items above to see where you're losing leads.</p>
+            </div>
+            <button id="seo-wa-btn" type="button" class="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white text-[#070709] hover:bg-gray-200 font-semibold text-sm transition whitespace-nowrap">
+              Fix Gaps on WhatsApp →
+            </button>
+          </div>
+        </div>
+
+        <!-- Tool 2: Ad Spend & ROI Calculator -->
+        <div id="panel-roi" class="hidden glass-card rounded-3xl p-6 sm:p-9">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div class="space-y-6">
+              <div>
+                <div class="flex justify-between text-sm mb-2">
+                  <label class="text-gray-300">Monthly Ad Budget</label>
+                  <span class="font-bold text-white">₹<span id="roi-budget-val">15,000</span></span>
+                </div>
+                <input id="roi-budget" type="range" min="5000" max="100000" step="5000" value="15000" class="w-full" />
+              </div>
+
+              <div>
+                <div class="flex justify-between text-sm mb-2">
+                  <label class="text-gray-300">Estimated Cost Per Lead (CPL)</label>
+                  <span class="font-bold text-white">₹<span id="roi-cpl-val">150</span></span>
+                </div>
+                <input id="roi-cpl" type="range" min="50" max="1000" step="25" value="150" class="w-full" />
+              </div>
+
+              <div>
+                <div class="flex justify-between text-sm mb-2">
+                  <label class="text-gray-300">Avg. Value Per Customer</label>
+                  <span class="font-bold text-white">₹<span id="roi-price-val">2,000</span></span>
+                </div>
+                <input id="roi-price" type="range" min="500" max="25000" step="500" value="2000" class="w-full" />
+              </div>
+
+              <div>
+                <div class="flex justify-between text-sm mb-2">
+                  <label class="text-gray-300">Lead-to-Sale Conversion Rate</label>
+                  <span class="font-bold text-white"><span id="roi-conv-val">20</span>%</span>
+                </div>
+                <input id="roi-conv" type="range" min="5" max="50" step="5" value="20" class="w-full" />
+              </div>
+            </div>
+
+            <div class="p-6 rounded-2xl border border-white/10 bg-[#0b0b0f] space-y-5">
+              <div class="grid grid-cols-2 gap-4 text-center">
+                <div class="p-3 rounded-xl bg-white/[0.03] border border-white/5">
+                  <p class="text-xs text-gray-400">Est. Monthly Leads</p>
+                  <p id="roi-leads-out" class="text-2xl font-bold text-white mt-1">100</p>
+                </div>
+                <div class="p-3 rounded-xl bg-white/[0.03] border border-white/5">
+                  <p class="text-xs text-gray-400">Est. New Customers</p>
+                  <p id="roi-sales-out" class="text-2xl font-bold text-white mt-1">20</p>
+                </div>
+              </div>
+
+              <div class="text-center p-4 rounded-xl bg-brand-500/10 border border-brand-500/30">
+                <p class="text-xs uppercase tracking-wider text-brand-400 font-semibold">Projected Monthly Revenue</p>
+                <p id="roi-rev-out" class="text-3xl sm:text-4xl font-extrabold text-white mt-1">₹40,000</p>
+                <p class="text-xs text-gray-400 mt-1">Approx. <span id="roi-roas-out" class="text-emerald-400 font-semibold">2.7x</span> return on ad spend (estimate)</p>
+              </div>
+
+              <button id="roi-wa-btn" type="button" class="w-full py-3.5 rounded-full bg-white text-[#070709] hover:bg-gray-200 font-semibold text-sm transition">
+                Discuss This Ad Plan →
+              </button>
+              <p class="text-[11px] text-gray-500 text-center">Projections are rough estimates and vary by niche, offer, and location.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 md:py-28 px-5">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <p class="text-xs uppercase tracking-widest text-brand-400 font-semibold mb-3">Our Capabilities</p>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">
+            Services designed to <span class="font-serif italic font-normal text-brand-400">scale</span> your brand
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="glass-card rounded-2xl p-7 hover:border-brand-500/40 transition">
+            <div class="w-10 h-10 rounded-xl bg-brand-500/15 border border-brand-500/30 flex items-center justify-center text-brand-400 font-bold mb-5">01</div>
+            <h3 class="text-xl font-bold mb-2">SEO & Local SEO</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">Rank higher on Google Search and Maps with technical optimization, high-intent content, and local visibility strategies that bring organic leads.</p>
+          </div>
+          <div class="glass-card rounded-2xl p-7 hover:border-brand-500/40 transition">
+            <div class="w-10 h-10 rounded-xl bg-brand-500/15 border border-brand-500/30 flex items-center justify-center text-brand-400 font-bold mb-5">02</div>
+            <h3 class="text-xl font-bold mb-2">Social Media Marketing</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">Build authority across Instagram, YouTube, and LinkedIn with data-backed content calendars, short-form reels, and consistent audience engagement.</p>
+          </div>
+          <div class="glass-card rounded-2xl p-7 hover:border-brand-500/40 transition">
+            <div class="w-10 h-10 rounded-xl bg-brand-500/15 border border-brand-500/30 flex items-center justify-center text-brand-400 font-bold mb-5">03</div>
+            <h3 class="text-xl font-bold mb-2">Paid Ads (Meta & Google)</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">Performance-driven ad campaigns engineered to lower acquisition costs, generate qualified inquiries, and maximize return on ad spend.</p>
+          </div>
+          <div class="glass-card rounded-2xl p-7 hover:border-brand-500/40 transition">
+            <div class="w-10 h-10 rounded-xl bg-brand-500/15 border border-brand-500/30 flex items-center justify-center text-brand-400 font-bold mb-5">04</div>
+            <h3 class="text-xl font-bold mb-2">Website Design & Dev</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">Lightning-fast, mobile-first landing pages and business websites built with clean UI/UX to convert visitors into paying customers.</p>
+          </div>
+          <div class="glass-card rounded-2xl p-7 hover:border-brand-500/40 transition">
+            <div class="w-10 h-10 rounded-xl bg-brand-500/15 border border-brand-500/30 flex items-center justify-center text-brand-400 font-bold mb-5">05</div>
+            <h3 class="text-xl font-bold mb-2">Mobile & Web Apps</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">Custom Android utility apps, web tools, and automated lead-capture workflows tailored to solve real business problems.</p>
+          </div>
+          <div class="glass-card rounded-2xl p-7 hover:border-brand-500/40 transition">
+            <div class="w-10 h-10 rounded-xl bg-brand-500/15 border border-brand-500/30 flex items-center justify-center text-brand-400 font-bold mb-5">06</div>
+            <h3 class="text-xl font-bold mb-2">Brand Strategy & Copy</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">Sharp positioning, conversion copywriting, and minimalist visual systems that make your brand stand out in crowded markets.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why-us" class="py-20 px-5 border-t border-white/10">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <p class="text-xs uppercase tracking-widest text-brand-400 font-semibold mb-3">Why Oparth Digital</p>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Built for speed, clarity, and <span class="font-serif italic font-normal text-brand-400">real leads</span></h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="glass-card rounded-2xl p-6">
+            <h3 class="text-lg font-bold mb-2">No Vanity Metrics</h3>
+            <p class="text-sm text-gray-400 leading-relaxed">Likes don't pay bills. Every campaign and website is built around calls, WhatsApp inquiries, signups, and sales.</p>
+          </div>
+          <div class="glass-card rounded-2xl p-6">
+            <h3 class="text-lg font-bold mb-2">Mobile-First Speed</h3>
+            <p class="text-sm text-gray-400 leading-relaxed">Most Indian customers browse on phones. We design ultra-fast, thumb-friendly interfaces that load instantly on any network.</p>
+          </div>
+          <div class="glass-card rounded-2xl p-6">
+            <h3 class="text-lg font-bold mb-2">Transparent Pricing</h3>
+            <p class="text-sm text-gray-400 leading-relaxed">Clear deliverables, honest timelines, and direct communication with the founder—no hidden agency retainers or fluff.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="py-20 px-5 border-t border-white/10 bg-white/[0.01]">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center mb-14">
+          <p class="text-xs uppercase tracking-widest text-brand-400 font-semibold mb-3">How We Work</p>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Simple, transparent execution</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="p-6 rounded-2xl border border-white/10 bg-[#0b0b0f]">
+            <span class="text-xs font-semibold text-brand-400">STEP 1</span>
+            <h3 class="text-lg font-bold mt-2 mb-2">Audit & Strategy</h3>
+            <p class="text-sm text-gray-400">We analyze your current digital presence, competitors, and target audience to build a clear growth roadmap.</p>
+          </div>
+          <div class="p-6 rounded-2xl border border-white/10 bg-[#0b0b0f]">
+            <span class="text-xs font-semibold text-brand-400">STEP 2</span>
+            <h3 class="text-lg font-bold mt-2 mb-2">Build & Launch</h3>
+            <p class="text-sm text-gray-400">We design, develop, and launch your SEO assets, websites, apps, or ad campaigns with speed and precision.</p>
+          </div>
+          <div class="p-6 rounded-2xl border border-white/10 bg-[#0b0b0f]">
+            <span class="text-xs font-semibold text-brand-400">STEP 3</span>
+            <h3 class="text-lg font-bold mt-2 mb-2">Optimize & Scale</h3>
+            <p class="text-sm text-gray-400">We track real performance data, refine what converts best, and scale winning channels consistently.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Founder Section (Text-Only, No Image) -->
+    <section id="founder" class="py-20 px-5 border-t border-white/10">
+      <div class="max-w-4xl mx-auto">
+        <div class="glass-card rounded-3xl p-8 sm:p-12 text-center md:text-left">
+          <p class="text-xs uppercase tracking-widest text-brand-400 font-semibold mb-3">Leadership</p>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-2">Paritosh Aman</h2>
+          <p class="text-sm font-medium text-gray-400 mb-6">Founder — Oparth Digital</p>
+          <p class="text-gray-300 text-base leading-relaxed max-w-2xl">
+            I started <strong class="text-white">Oparth Digital</strong> with one goal: to help businesses, startups, and creators build digital systems that actually bring results—not just vanity metrics. From search engine visibility and conversion copywriting to fast web platforms and mobile utilities, every project is approached with a sharp focus on growth and clarity.
+          </p>
+          <div class="mt-8 flex flex-wrap items-center justify-center md:justify-start gap-4 text-sm">
+            <a href="tel:+917667933664" class="text-brand-400 hover:text-white transition font-medium">📞 +91 76679 33664</a>
+            <span class="text-white/20 hidden sm:inline">|</span>
+            <a href="mailto:paritosh10aman@gmail.com" class="text-brand-400 hover:text-white transition font-medium">✉️ paritosh10aman@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 px-5 border-t border-white/10">
+      <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-12">
+          <p class="text-xs uppercase tracking-widest text-brand-400 font-semibold mb-3">FAQ</p>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Common Questions</h2>
+        </div>
+
+        <div class="space-y-4">
+          <div class="faq-item glass-card rounded-2xl p-5 cursor-pointer">
+            <div class="flex items-center justify-between gap-4">
+              <h3 class="text-sm sm:text-base font-semibold">How do I get started with Oparth Digital?</h3>
+              <span class="faq-icon text-xl text-brand-400 transition-transform duration-200">+</span>
+            </div>
+            <div class="faq-content">
+              <p class="text-sm text-gray-400 pt-3">Try our free scorecard above, fill out the inquiry form below, or message directly on WhatsApp at +91 76679 33664.</p>
+            </div>
+          </div>
+
+          <div class="faq-item glass-card rounded-2xl p-5 cursor-pointer">
+            <div class="flex items-center justify-between gap-4">
+              <h3 class="text-sm sm:text-base font-semibold">How long does it take to build a website?</h3>
+              <span class="faq-icon text-xl text-brand-400 transition-transform duration-200">+</span>
+            </div>
+            <div class="faq-content">
+              <p class="text-sm text-gray-400 pt-3">Typically, a high-converting landing page takes about 3–5 days, while a multi-page business site or custom web tool takes 1–3 weeks depending on scope.</p>
+            </div>
+          </div>
+
+          <div class="faq-item glass-card rounded-2xl p-5 cursor-pointer">
+            <div class="flex items-center justify-between gap-4">
+              <h3 class="text-sm sm:text-base font-semibold">Do you work with local businesses outside Bihar?</h3>
+              <span class="faq-icon text-xl text-brand-400 transition-transform duration-200">+</span>
+            </div>
+            <div class="faq-content">
+              <p class="text-sm text-gray-400 pt-3">Yes—we work remotely with businesses, startups, and creators across India while also offering Local SEO focused on cities like Patna, Purnea, and nearby regions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Direct WhatsApp Inquiry Section -->
+    <section id="contact" class="py-20 md:py-28 px-5 border-t border-white/10 glow-bg">
+      <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-10">
+          <p class="text-xs uppercase tracking-widest text-brand-400 font-semibold mb-3">Let's Talk</p>
+          <h2 class="text-3xl sm:text-5xl font-bold tracking-tight mb-4">
+            Ready to grow with <span class="font-serif italic font-normal text-brand-400">Oparth Digital</span>?
+          </h2>
+          <p class="text-gray-400 text-sm sm:text-base">Send your project details directly to WhatsApp or reach out via call/email.</p>
+        </div>
+
+        <form id="whatsapp-form" class="glass-card rounded-3xl p-6 sm:p-8 space-y-4 mb-8">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs text-gray-400 mb-1.5">Your Name</label>
+              <input id="lead-name" type="text" required placeholder="e.g. Rahul Kumar" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-brand-500" />
+            </div>
+            <div>
+              <label class="block text-xs text-gray-400 mb-1.5">Service Needed</label>
+              <select id="lead-service" class="w-full px-4 py-3 rounded-xl bg-[#111118] border border-white/10 text-sm text-white focus:outline-none focus:border-brand-500">
+                <option value="SEO & Local SEO">SEO & Local SEO</option>
+                <option value="Website Design & Development">Website Design & Development</option>
+                <option value="Social Media Marketing">Social Media Marketing</option>
+                <option value="Paid Ads (Meta / Google)">Paid Ads (Meta / Google)</option>
+                <option value="Mobile / Web App Development">Mobile / Web App Development</option>
+                <option value="Other / Consultation">Other / Consultation</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs text-gray-400 mb-1.5">Project Details</label>
+            <textarea id="lead-message" rows="3" placeholder="Tell us briefly about your business or goal..." class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-brand-500"></textarea>
+          </div>
+          <button type="submit" class="w-full py-3.5 rounded-full bg-brand-500 hover:bg-brand-600 text-white font-semibold text-sm transition shadow-lg shadow-brand-500/20">
+            Send Inquiry on WhatsApp →
+          </button>
+        </form>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <a href="tel:+917667933664" class="glass-card rounded-2xl p-5 hover:border-brand-500/50 transition text-center sm:text-left">
+            <p class="text-xs text-gray-400 uppercase tracking-wider mb-1">Call / Inquiry</p>
+            <p class="text-base font-bold text-white">+91 76679 33664</p>
+          </a>
+          <a href="mailto:paritosh10aman@gmail.com" class="glass-card rounded-2xl p-5 hover:border-brand-500/50 transition text-center sm:text-left">
+            <p class="text-xs text-gray-400 uppercase tracking-wider mb-1">Email Us</p>
+            <p class="text-sm sm:text-base font-bold text-white break-all">paritosh10aman@gmail.com</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-8 px-5 text-center text-xs text-gray-500">
+      <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p>© 2026 Oparth Digital ✦. All rights reserved.</p>
+        <p>Founded by <span class="text-gray-300">Paritosh Aman</span> · Bihar, India</p>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/917667933664?text=Hi%20Paritosh%2C%20I%20would%20like%20to%20inquire%20about%20Oparth%20Digital." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-40 px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold shadow-lg shadow-emerald-500/30 transition flex items-center gap-2">
+      <span>WhatsApp</span>
+    </a>
+
+    <!-- Interactive JavaScript -->
+    <script>
+      // Hamburger Menu Toggle
+      const menuBtn = document.getElementById('menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('icon-open');
+      const iconClose = document.getElementById('icon-close');
+
+      menuBtn.addEventListener('click', () => {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        iconOpen.classList.toggle('hidden', !isOpen);
+        iconClose.classList.toggle('hidden', isOpen);
+      });
+
+      document.querySelectorAll('.mobile-link').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+        });
+      });
+
+      // FAQ Accordion
+      document.querySelectorAll('.faq-item').forEach(item => {
+        item.addEventListener('click', () => {
+          item.classList.toggle('open');
+        });
+      });
+
+      // Free Tools Tab Switcher
+      const tabSeo = document.getElementById('tab-seo');
+      const tabRoi = document.getElementById('tab-roi');
+      const panelSeo = document.getElementById('panel-seo');
+      const panelRoi = document.getElementById('panel-roi');
+
+      function switchTab(activeTab) {
+        if (activeTab === 'seo') {
+          tabSeo.classList.add('bg-brand-500', 'text-white');
+          tabSeo.classList.remove('text-gray-300');
+          tabRoi.classList.remove('bg-brand-500', 'text-white');
+          tabRoi.classList.add('text-gray-300');
+          panelSeo.classList.remove('hidden');
+          panelRoi.classList.add('hidden');
+        } else {
+          tabRoi.classList.add('bg-brand-500', 'text-white');
+          tabRoi.classList.remove('text-gray-300');
+          tabSeo.classList.remove('bg-brand-500', 'text-white');
+          tabSeo.classList.add('text-gray-300');
+          panelRoi.classList.remove('hidden');
+          panelSeo.classList.add('hidden');
+        }
+      }
+      tabSeo.addEventListener('click', () => switchTab('seo'));
+      tabRoi.addEventListener('click', () => switchTab('roi'));
+
+      // Tool 1: Local SEO Scorecard Logic
+      const seoChecks = document.querySelectorAll('.seo-check');
+      const seoScoreNum = document.getElementById('seo-score-num');
+      const seoVerdict = document.getElementById('seo-score-verdict');
+
+      function updateSeoScore() {
+        let total = 0;
+        seoChecks.forEach(cb => { if (cb.checked) total += parseInt(cb.value, 10); });
+        seoScoreNum.textContent = total;
+        if (total === 0) {
+          seoVerdict.textContent = "Check the items above to see where you're losing leads.";
+        } else if (total < 40) {
+          seoVerdict.textContent = "Critical gap: local competitors are likely capturing most of your searches.";
+        } else if (total < 75) {
+          seoVerdict.textContent = "Good base, but a few targeted fixes can bring noticeably more calls.";
+        } else {
+          seoVerdict.textContent = "Strong setup! Focus on scaling paid ads and conversion optimization.";
+        }
+      }
+      seoChecks.forEach(cb => cb.addEventListener('change', updateSeoScore));
+
+      document.getElementById('seo-wa-btn').addEventListener('click', () => {
+        const biz = document.getElementById('seo-biz-name').value.trim();
+        const score = seoScoreNum.textContent;
+        const msg = `Hi Paritosh, I scored ${score}/100 on the Oparth Digital Local SEO Scorecard${biz ? ' for ' + biz : ''}. Can you help me fix the gaps?`;
+        window.open(`https://wa.me/917667933664?text=${encodeURIComponent(msg)}`, '_blank');
+      });
+
+      // Tool 2: Ad ROI Calculator Logic
+      const roiBudget = document.getElementById('roi-budget');
+      const roiCpl = document.getElementById('roi-cpl');
+      const roiPrice = document.getElementById('roi-price');
+      const roiConv = document.getElementById('roi-conv');
+
+      function formatINR(num) {
+        return Math.round(num).toLocaleString('en-IN');
+      }
+
+      function updateRoi() {
+        const budget = parseInt(roiBudget.value, 10);
+        const cpl = parseInt(roiCpl.value, 10);
+        const price = parseInt(roiPrice.value, 10);
+        const conv = parseInt(roiConv.value, 10);
+
+        document.getElementById('roi-budget-val').textContent = formatINR(budget);
+        document.getElementById('roi-cpl-val').textContent = formatINR(cpl);
+        document.getElementById('roi-price-val').textContent = formatINR(price);
+        document.getElementById('roi-conv-val').textContent = conv;
+
+        const leads = Math.floor(budget / cpl);
+        const sales = Math.floor(leads * (conv / 100));
+        const rev = sales * price;
+        const roas = budget > 0 ? (rev / budget).toFixed(1) : '0.0';
+
+        document.getElementById('roi-leads-out').textContent = formatINR(leads);
+        document.getElementById('roi-sales-out').textContent = formatINR(sales);
+        document.getElementById('roi-rev-out').textContent = '₹' + formatINR(rev);
+        document.getElementById('roi-roas-out').textContent = roas + 'x';
+      }
+      [roiBudget, roiCpl, roiPrice, roiConv].forEach(el => el.addEventListener('input', updateRoi));
+      updateRoi();
+
+      document.getElementById('roi-wa-btn').addEventListener('click', () => {
+        const budget = formatINR(parseInt(roiBudget.value, 10));
+        const rev = document.getElementById('roi-rev-out').textContent;
+        const msg = `Hi Paritosh, I used the Oparth Digital Ad ROI Calculator (Budget: ₹${budget}/mo, Est. Revenue: ${rev}). I'd like to discuss an ad strategy.`;
+        window.open(`https://wa.me/917667933664?text=${encodeURIComponent(msg)}`, '_blank');
+      });
+
+      // WhatsApp Lead Form
+      document.getElementById('whatsapp-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('lead-name').value.trim();
+        const service = document.getElementById('lead-service').value;
+        const message = document.getElementById('lead-message').value.trim();
+        const text = `Hi Paritosh, I'm ${name}. I'm interested in *${service}*.${message ? ' Details: ' + message : ''}`;
+        window.open(`https://wa.me/917667933664?text=${encodeURIComponent(text)}`, '_blank');
+      });
+    </script>
+
+  </body>
+</html>

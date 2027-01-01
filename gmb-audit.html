@@ -12,10 +12,52 @@
     <!-- Primary SEO Meta Tags -->
     <title>Free GMB & AI Visibility Audit — Oparth Digital</title>
     <meta name="title" content="Free GMB & AI Visibility Audit — Oparth Digital" />
-    <meta name="description" content="Paste your Google Maps link to get an instant audit of your local presence, AI Search (AEO) gaps, and estimated missed calls." />
+    <meta name="description" content="Paste your Google Maps link to get an instant live audit of your star rating, reviews, website, phone, hours, photos, and AI Search (AEO) gaps." />
+    <meta name="keywords" content="free GMB audit, Google Business Profile audit India, Google Maps ranking checker, local SEO audit tool, AI search visibility, Oparth Digital" />
     <meta name="author" content="Oparth Digital" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://oparth.in/gmb-audit" />
+
+    <!-- Open Graph / WhatsApp Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Oparth Digital" />
+    <meta property="og:url" content="https://oparth.in/gmb-audit" />
+    <meta property="og:title" content="Free Live GMB & AI Audit — Oparth Digital" />
+    <meta property="og:description" content="Paste your Google Maps link and see your live rating, reviews, website status, and ranking gaps in seconds." />
+
+    <!-- FAQ Schema for Google & AI Search (ChatGPT / Gemini) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does this free GMB & AI Audit check?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our tool pulls live Google Maps data including your star rating, total reviews, website link status, phone number, opening hours, primary category, and photos—then scores your profile out of 100 and highlights missing local SEO and AI visibility gaps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I find my Google Maps link to run the audit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open Google Maps, search for your business, tap Share, and copy the link. You can also simply type your exact business name and city (for example: Smile Dental Clinic Patna)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this GMB audit really free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, running the audit and viewing your core score and live business stats is completely free with no login required."
+          }
+        }
+      ]
+    }
+    </script>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -69,6 +111,17 @@
         transform: rotate(-90deg);
         transform-origin: 50% 50%;
       }
+      .faq-content {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+      }
+      .faq-item.open .faq-content {
+        max-height: 240px;
+      }
+      .faq-item.open .faq-icon {
+        transform: rotate(45deg);
+      }
       @keyframes fadeUp {
         from { opacity: 0; transform: translateY(10px); }
         to { opacity: 1; transform: translateY(0); }
@@ -81,21 +134,22 @@
 
   <body class="bg-[#070709] text-gray-100 antialiased selection:bg-brand-500 selection:text-white overflow-x-hidden font-sans min-h-screen flex flex-col">
 
-    <!-- Minimalist Floating Header -->
+    <!-- Minimalist Floating Header (Clean Root URLs) -->
     <header class="fixed top-3 left-0 right-0 z-50 px-4">
       <div class="max-w-5xl mx-auto h-14 px-5 rounded-full border border-white/10 bg-[#0b0b0f]/85 backdrop-blur-xl flex items-center justify-between shadow-lg shadow-black/40">
-        <a href="index.html" class="flex items-baseline gap-1 tracking-tight leading-none select-none">
+        <!-- Logo links to clean domain root '/' -->
+        <a href="/" class="flex items-baseline gap-1 tracking-tight leading-none select-none">
           <span class="text-xl font-extrabold text-white tracking-tight">Oparth</span>
           <span class="font-serif italic text-[22px] font-normal text-brand-400">Digital</span>
         </a>
 
         <nav class="hidden md:flex items-center gap-6 text-[13px] text-gray-400">
-          <a href="index.html#solutions" class="hover:text-white transition">Solutions</a>
-          <a href="gmb-audit.html" class="text-brand-400 font-medium transition">GMB Audit</a>
-          <a href="index.html#pricing" class="hover:text-white transition">Packages</a>
-          <a href="index.html#process" class="hover:text-white transition">Process</a>
-          <a href="index.html#founder-note" class="hover:text-white transition">Vision</a>
-          <a href="index.html#faq" class="hover:text-white transition">FAQ</a>
+          <a href="/#solutions" class="hover:text-white transition">Solutions</a>
+          <a href="/gmb-audit" class="hover:text-white active:text-brand-400 transition">GMB Audit</a>
+          <a href="/#pricing" class="hover:text-white transition">Packages</a>
+          <a href="/#process" class="hover:text-white transition">Process</a>
+          <a href="/#founder-note" class="hover:text-white transition">Vision</a>
+          <a href="#faq" class="hover:text-white transition">FAQ</a>
         </nav>
 
         <div class="flex items-center gap-3">
@@ -109,22 +163,22 @@
         </div>
       </div>
 
-      <!-- Mobile Drawer -->
+      <!-- Mobile Drawer (No permanent glow) -->
       <div id="mobile-menu" class="hidden md:hidden max-w-5xl mx-auto mt-2 rounded-3xl border border-white/10 bg-[#0b0b0f]/95 backdrop-blur-2xl px-6 py-6 shadow-2xl">
         <div class="space-y-1">
-          <a href="index.html" class="mobile-link flex items-center justify-between py-2.5 text-base font-medium text-gray-200 hover:text-white transition">
+          <a href="/" class="mobile-link flex items-center justify-between py-2.5 text-base font-medium text-gray-200 active:text-brand-400 hover:text-white transition">
             <span>Home</span><span class="text-xs text-gray-600">01</span>
           </a>
-          <a href="gmb-audit.html" class="mobile-link flex items-center justify-between py-2.5 text-base font-medium text-brand-400 transition">
-            <span>GMB Audit</span><span class="text-xs text-brand-400/60">02</span>
+          <a href="/#solutions" class="mobile-link flex items-center justify-between py-2.5 text-base font-medium text-gray-200 active:text-brand-400 hover:text-white transition">
+            <span>Solutions</span><span class="text-xs text-gray-600">02</span>
           </a>
-          <a href="index.html#solutions" class="mobile-link flex items-center justify-between py-2.5 text-base font-medium text-gray-200 hover:text-white transition">
-            <span>Solutions</span><span class="text-xs text-gray-600">03</span>
+          <a href="/#pricing" class="mobile-link flex items-center justify-between py-2.5 text-base font-medium text-gray-200 active:text-brand-400 hover:text-white transition">
+            <span>Packages</span><span class="text-xs text-gray-600">03</span>
           </a>
-          <a href="index.html#pricing" class="mobile-link flex items-center justify-between py-2.5 text-base font-medium text-gray-200 hover:text-white transition">
-            <span>Packages</span><span class="text-xs text-gray-600">04</span>
+          <a href="#faq" class="mobile-link flex items-center justify-between py-2.5 text-base font-medium text-gray-200 active:text-brand-400 hover:text-white transition">
+            <span>FAQ</span><span class="text-xs text-gray-600">04</span>
           </a>
-          <a href="index.html#contact" class="mobile-link flex items-center justify-between py-2.5 text-base font-medium text-gray-200 hover:text-white transition">
+          <a href="/#contact" class="mobile-link flex items-center justify-between py-2.5 text-base font-medium text-gray-200 active:text-brand-400 hover:text-white transition">
             <span>Contact Us</span><span class="text-xs text-gray-600">05</span>
           </a>
         </div>
@@ -136,34 +190,34 @@
     </header>
 
     <!-- Main Audit Section -->
-    <main class="flex-1 pt-28 pb-20 md:pt-36 md:pb-24 px-4 sm:px-5 glow-bg">
+    <main class="flex-1 pt-28 pb-16 md:pt-36 md:pb-20 px-4 sm:px-5 glow-bg">
       <div class="max-w-4xl mx-auto">
 
         <!-- Hero Heading -->
         <div class="text-center max-w-2xl mx-auto mb-10">
           <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-white/10 bg-white/5 text-xs text-gray-300 mb-5">
             <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-            <span>Free Diagnostic • Instant Report</span>
+            <span>Live Google Maps Data • Free Instant Audit</span>
           </div>
           <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.12] mb-4">
-            Free
+            Free Live
             <span class="font-serif italic font-normal text-brand-400">GMB & AI</span>
             Audit
           </h1>
           <p class="text-sm sm:text-base text-gray-400 leading-relaxed">
-            Bas apna Google Maps link ya business name + city paste karo—hum aapka listing analyze karke bata denge kahan calls leak ho rahe hain.
+            Bas apna Google Maps link ya business name + city paste karo—hum Google se live rating, reviews, website status aur missing calls ka data turant dikha denge.
           </p>
         </div>
 
-        <!-- Single-Input Audit Card -->
+        <!-- Single-Input Live Audit Card -->
         <div class="glass-card rounded-3xl p-5 sm:p-8 shadow-2xl shadow-black/40 mb-8">
           <form id="audit-form" class="flex flex-col sm:flex-row gap-3">
             <input
               id="gmb-input"
               type="text"
               required
-              placeholder="Paste Google Maps link OR type e.g. 'Smile Dental Clinic Patna'"
-              class="flex-1 px-4 py-3.5 rounded-2xl bg-[#0b0b0f] border border-white/15 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-brand-500 transition"
+              placeholder="Paste Google Maps link OR type e.g. 'AIIMS Patna'"
+              class="flex-1 min-w-0 px-4 py-3.5 rounded-2xl bg-[#0b0b0f] border border-white/15 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-brand-500 transition"
             />
             <button
               id="audit-btn"
@@ -173,21 +227,21 @@
               Audit Chalao →
             </button>
           </form>
-          <p id="audit-error" class="hidden text-xs text-rose-400 mt-3"></p>
+          <p id="audit-error" class="hidden text-xs text-rose-400 mt-3 break-words"></p>
         </div>
 
         <!-- Loading State -->
         <div id="loading-box" class="hidden glass-card rounded-3xl p-12 text-center animate-fade-up">
           <div class="w-12 h-12 rounded-full border-2 border-brand-500/30 border-t-brand-500 animate-spin mx-auto mb-5"></div>
-          <p class="text-base font-semibold text-white">Aapka Google Maps listing check ho raha hai...</p>
-          <p class="text-xs text-gray-500 mt-1.5">Parsing location, category, local SEO & AI visibility signals</p>
+          <p class="text-base font-semibold text-white">Google Maps se live data pull ho raha hai...</p>
+          <p class="text-xs text-gray-500 mt-1.5">Checking rating, reviews, website, phone, hours, category & photos</p>
         </div>
 
         <!-- Results Dashboard -->
         <div id="results-box" class="hidden animate-fade-up space-y-6">
 
-          <!-- Top Business Card + Score Ring -->
-          <div class="glass-card rounded-3xl p-6 sm:p-8 grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+          <!-- Top Live Business Card + Score Ring -->
+          <div class="glass-card rounded-3xl p-5 sm:p-8 grid grid-cols-1 md:grid-cols-3 gap-6 items-center overflow-hidden">
             <div class="flex flex-col items-center">
               <div class="relative w-32 h-32">
                 <svg class="w-full h-full" viewBox="0 0 120 120">
@@ -202,28 +256,31 @@
               <span id="score-badge" class="mt-3 px-3 py-1 rounded-full text-xs font-bold bg-white/10 text-gray-200">—</span>
             </div>
 
-            <div class="md:col-span-2 text-center md:text-left space-y-2.5">
+            <div class="md:col-span-2 min-w-0 text-center md:text-left space-y-2.5">
               <span id="biz-cat" class="inline-block text-[11px] font-semibold uppercase tracking-widest text-brand-400"></span>
-              <h2 id="biz-name" class="text-2xl sm:text-3xl font-bold text-white leading-tight"></h2>
-              <p id="biz-address" class="text-xs sm:text-sm text-gray-400"></p>
+              <h2 id="biz-name" class="text-2xl sm:text-3xl font-bold text-white leading-tight break-words overflow-hidden"></h2>
+              <p id="biz-address" class="text-xs sm:text-sm text-gray-400 break-words"></p>
 
-              <!-- Data Pills -->
+              <!-- Instant Trust Pills (Website Yes/No, Phone, Hours) -->
+              <div id="quick-checks" class="flex flex-wrap items-center justify-center md:justify-start gap-2 pt-1 text-[11px] font-semibold"></div>
+
+              <!-- Live Stat Tiles -->
               <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-3">
                 <div class="p-3 rounded-xl bg-[#0b0b0f] border border-white/10">
                   <p class="text-[10px] uppercase tracking-wider text-gray-500">Rating</p>
-                  <p id="stat-rating" class="text-sm font-bold text-white mt-0.5">—</p>
+                  <p id="stat-rating" class="text-base font-bold text-white mt-0.5">—</p>
                 </div>
                 <div class="p-3 rounded-xl bg-[#0b0b0f] border border-white/10">
                   <p class="text-[10px] uppercase tracking-wider text-gray-500">Reviews</p>
-                  <p id="stat-reviews" class="text-sm font-bold text-white mt-0.5">—</p>
+                  <p id="stat-reviews" class="text-base font-bold text-white mt-0.5">—</p>
                 </div>
                 <div class="p-3 rounded-xl bg-[#0b0b0f] border border-white/10">
                   <p class="text-[10px] uppercase tracking-wider text-gray-500">Photos</p>
-                  <p id="stat-photos" class="text-sm font-bold text-white mt-0.5">—</p>
+                  <p id="stat-photos" class="text-base font-bold text-white mt-0.5">—</p>
                 </div>
                 <div class="p-3 rounded-xl bg-[#0b0b0f] border border-white/10">
                   <p class="text-[10px] uppercase tracking-wider text-gray-500">Est. Missed / mo</p>
-                  <p id="stat-missed" class="text-sm font-bold text-amber-400 mt-0.5">—</p>
+                  <p id="stat-missed" class="text-base font-bold text-amber-400 mt-0.5">—</p>
                 </div>
               </div>
             </div>
@@ -232,7 +289,7 @@
           <!-- Email Gate for Full Action Plan -->
           <div class="glass-card rounded-3xl overflow-hidden">
             <div class="px-6 py-4 border-b border-white/10 flex items-center justify-between">
-              <h3 class="text-sm sm:text-base font-bold text-white">Action Points to Check (<span id="gap-count">0</span>)</h3>
+              <h3 class="text-sm sm:text-base font-bold text-white">Gaps Detected (<span id="gap-count">0</span>)</h3>
               <span id="lock-badge" class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">Locked Preview</span>
             </div>
 
@@ -242,7 +299,7 @@
               <div id="unlock-overlay" class="absolute inset-0 flex items-center justify-center p-5 bg-[#0b0b0f]/75 backdrop-blur-sm">
                 <form id="unlock-form" class="w-full max-w-md glass-card rounded-2xl p-5 sm:p-6 text-center space-y-3 border-brand-500/40">
                   <h4 class="text-base font-bold text-white">Unlock Full Audit Report</h4>
-                  <p class="text-xs text-gray-400">Apna email daalo aur saare ranking gaps + fixes turant dekho.</p>
+                  <p class="text-xs text-gray-400">Apna email daalo aur saare real gaps + fixes turant dekho.</p>
                   <input
                     id="lead-email"
                     type="email"
@@ -260,11 +317,11 @@
 
           <!-- Passed Signals -->
           <div id="passed-box" class="hidden glass-card rounded-3xl p-6">
-            <h3 class="text-sm font-bold text-emerald-400 uppercase tracking-wider mb-3">Initial Checks Passed</h3>
+            <h3 class="text-sm font-bold text-emerald-400 uppercase tracking-wider mb-3">What's Working Well</h3>
             <ul id="passed-list" class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm text-gray-300"></ul>
           </div>
 
-          <!-- Final CTA -->
+          <!-- Final Conversion CTA -->
           <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
             <a id="maps-open-link" href="#" target="_blank" rel="noopener noreferrer" class="text-xs text-gray-400 hover:text-white underline underline-offset-4">
               View Listing on Google Maps ↗
@@ -276,15 +333,83 @@
 
         </div>
 
+        <!-- SEO Content Section: What We Check -->
+        <section class="mt-20 pt-16 border-t border-white/10">
+          <div class="text-center max-w-2xl mx-auto mb-10">
+            <p class="text-xs uppercase tracking-widest text-brand-400 font-semibold mb-2">Why GMB Audit Matters</p>
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">
+              Google Maps par sirf dikhna kaafi nahi — <span class="font-serif italic font-normal text-brand-400">Top 3 mein aana zaroori hai</span>
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+            <div class="glass-card rounded-2xl p-6">
+              <p class="text-xs font-bold text-brand-400 mb-2">01 • TRUST SIGNALS</p>
+              <h3 class="text-base font-bold text-white mb-1.5">Rating & Review Velocity</h3>
+              <p class="text-xs text-gray-400 leading-relaxed">Most local customers pick listings with a 4.5★+ rating and steady recent reviews before tapping Call or Directions.</p>
+            </div>
+            <div class="glass-card rounded-2xl p-6">
+              <p class="text-xs font-bold text-brand-400 mb-2">02 • CONVERSION LEAKS</p>
+              <h3 class="text-base font-bold text-white mb-1.5">Website, Phone & Hours</h3>
+              <p class="text-xs text-gray-400 leading-relaxed">Missing opening hours, phone numbers, or a fast mobile website quietly push ready-to-buy callers straight to nearby competitors.</p>
+            </div>
+            <div class="glass-card rounded-2xl p-6">
+              <p class="text-xs font-bold text-brand-400 mb-2">03 • AI SEARCH (AEO)</p>
+              <h3 class="text-base font-bold text-white mb-1.5">ChatGPT & Gemini Readiness</h3>
+              <p class="text-xs text-gray-400 leading-relaxed">Clean categories, consistent NAP details, and active profile data help AI assistants confidently recommend your business.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- SEO FAQ Accordion -->
+        <section id="faq" class="mt-16 pt-12 border-t border-white/10 max-w-3xl mx-auto">
+          <div class="text-center mb-8">
+            <p class="text-xs uppercase tracking-widest text-brand-400 font-semibold mb-2">FAQ</p>
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">Seedhe Sawaal, Clear Jawaab</h2>
+          </div>
+
+          <div class="space-y-3">
+            <div class="faq-item glass-card rounded-2xl p-5 cursor-pointer">
+              <div class="flex items-center justify-between gap-4">
+                <h3 class="text-sm sm:text-base font-semibold">Where do I find my Google Maps link?</h3>
+                <span class="faq-icon text-xl text-brand-400 transition-transform duration-200">+</span>
+              </div>
+              <div class="faq-content">
+                <p class="text-xs sm:text-sm text-gray-400 pt-3">Open Google Maps, search your shop or clinic name, tap <strong>Share → Copy Link</strong>, and paste it above. You can also just type your exact business name and city (e.g., <em>"Smile Dental Clinic Patna"</em>).</p>
+              </div>
+            </div>
+
+            <div class="faq-item glass-card rounded-2xl p-5 cursor-pointer">
+              <div class="flex items-center justify-between gap-4">
+                <h3 class="text-sm sm:text-base font-semibold">What does this free GMB & AI Audit check?</h3>
+                <span class="faq-icon text-xl text-brand-400 transition-transform duration-200">+</span>
+              </div>
+              <div class="faq-content">
+                <p class="text-xs sm:text-sm text-gray-400 pt-3">We pull live data from Google Maps—star rating, total reviews, website status, phone number, opening hours, primary category, and photos—and score your profile out of 100 with prioritized fixes.</p>
+              </div>
+            </div>
+
+            <div class="faq-item glass-card rounded-2xl p-5 cursor-pointer">
+              <div class="flex items-center justify-between gap-4">
+                <h3 class="text-sm sm:text-base font-semibold">Can Oparth Digital fix these gaps for us?</h3>
+                <span class="faq-icon text-xl text-brand-400 transition-transform duration-200">+</span>
+              </div>
+              <div class="faq-content">
+                <p class="text-xs sm:text-sm text-gray-400 pt-3">Yes—after running your audit, tap <strong>WhatsApp Pe Free Review Lo →</strong> and our team will share a direct step-by-step plan to optimize your Google Maps listing, review system, and AI Search visibility.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
       </div>
     </main>
 
-    <!-- 4-Column Brand Footer -->
+    <!-- 4-Column Brand Footer (Clean Root URLs) -->
     <footer class="border-t border-white/10 bg-[#050507] pt-14 pb-10 px-5 text-sm">
       <div class="max-w-6xl mx-auto">
         <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
           <div class="col-span-2 md:col-span-1">
-            <a href="index.html" class="flex items-baseline gap-1 tracking-tight leading-none">
+            <a href="/" class="flex items-baseline gap-1 tracking-tight leading-none">
               <span class="text-xl font-extrabold text-white">Oparth</span>
               <span class="font-serif italic text-[22px] font-normal text-brand-400">Digital</span>
             </a>
@@ -297,28 +422,28 @@
           <div>
             <p class="text-xs font-semibold uppercase tracking-wider text-gray-200 mb-3">Solutions</p>
             <ul class="space-y-2.5 text-xs text-gray-400">
-              <li><a href="index.html#solutions" class="hover:text-white transition">Google Maps Top 3</a></li>
-              <li><a href="index.html#solutions" class="hover:text-white transition">AI Search (AEO)</a></li>
-              <li><a href="index.html#solutions" class="hover:text-white transition">WhatsApp Lead Systems</a></li>
-              <li><a href="index.html#solutions" class="hover:text-white transition">Meta & Google Ads</a></li>
+              <li><a href="/#solutions" class="hover:text-white transition">Google Maps Top 3</a></li>
+              <li><a href="/#solutions" class="hover:text-white transition">AI Search (AEO)</a></li>
+              <li><a href="/#solutions" class="hover:text-white transition">WhatsApp Lead Systems</a></li>
+              <li><a href="/#solutions" class="hover:text-white transition">Meta & Google Ads</a></li>
             </ul>
           </div>
 
           <div>
             <p class="text-xs font-semibold uppercase tracking-wider text-gray-200 mb-3">Tools</p>
             <ul class="space-y-2.5 text-xs text-gray-400">
-              <li><a href="gmb-audit.html" class="text-brand-400 hover:text-white transition">GMB & AI Audit</a></li>
-              <li><a href="index.html#pricing" class="hover:text-white transition">Packages & Pricing</a></li>
-              <li><a href="index.html#process" class="hover:text-white transition">How It Works</a></li>
-              <li><a href="index.html#faq" class="hover:text-white transition">FAQ</a></li>
+              <li><a href="/gmb-audit" class="hover:text-white transition">GMB & AI Audit</a></li>
+              <li><a href="/#pricing" class="hover:text-white transition">Packages & Pricing</a></li>
+              <li><a href="/#process" class="hover:text-white transition">How It Works</a></li>
+              <li><a href="#faq" class="hover:text-white transition">FAQ</a></li>
             </ul>
           </div>
 
           <div>
             <p class="text-xs font-semibold uppercase tracking-wider text-gray-200 mb-3">Company</p>
             <ul class="space-y-2.5 text-xs text-gray-400">
-              <li><a href="index.html#founder-note" class="hover:text-white transition">About / Vision</a></li>
-              <li><a href="index.html#contact" class="hover:text-white transition">Contact Team</a></li>
+              <li><a href="/#founder-note" class="hover:text-white transition">About / Vision</a></li>
+              <li><a href="/#contact" class="hover:text-white transition">Contact Team</a></li>
               <li><a href="tel:+917667933664" class="hover:text-white transition">+91 76679 33664</a></li>
               <li><a href="mailto:paritosh10aman@gmail.com" class="hover:text-white transition break-all">paritosh10aman@gmail.com</a></li>
             </ul>
@@ -332,7 +457,12 @@
       </div>
     </footer>
 
-    <!-- Live API Integration Script -->
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/917667933664?text=Hi%20Oparth%20Digital%20Team%2C%20I%20am%20on%20the%20GMB%20Audit%20page%20and%20want%20to%20talk." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-40 px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold shadow-lg shadow-emerald-500/30 transition flex items-center gap-2">
+      <span>WhatsApp</span>
+    </a>
+
+    <!-- Live SerpApi Worker Integration Script -->
     <script>
       const WORKER_URL = "https://oparth-gmb-audit.office-minimalclub.workers.dev";
 
@@ -347,6 +477,13 @@
         link.addEventListener('click', () => {
           mobileMenu.classList.add('hidden');
           menuBtn.classList.remove('menu-open');
+        });
+      });
+
+      // FAQ Accordion
+      document.querySelectorAll('.faq-item').forEach(item => {
+        item.addEventListener('click', () => {
+          item.classList.toggle('open');
         });
       });
 
@@ -400,14 +537,21 @@
         const a = data.audit;
 
         document.getElementById('biz-cat').textContent = b.category || "Local Business";
-        document.getElementById('biz-name').textContent = b.name;
+        document.getElementById('biz-name').textContent = b.name || "Business Listing";
         document.getElementById('biz-address').textContent = b.address || "";
 
-        // Clean fallback labels when running zero-billing worker
-        document.getElementById('stat-rating').textContent = b.rating ? `${b.rating} ★` : "Manual Check";
-        document.getElementById('stat-reviews').textContent = (b.reviewCount !== undefined && b.reviewCount !== null) ? b.reviewCount : "Pending";
-        document.getElementById('stat-photos').textContent = b.photoCount ? `${b.photoCount}+` : "Audit Req.";
-        document.getElementById('stat-missed').textContent = a.estimatedMissedInquiries || "18–35";
+        // Instant Yes / No Trust Pills
+        document.getElementById('quick-checks').innerHTML = `
+          <span class="px-2.5 py-1 rounded-full ${b.website ? 'bg-emerald-500/15 text-emerald-300 border border-emerald-500/30' : 'bg-rose-500/15 text-rose-300 border border-rose-500/30'}">${b.website ? 'Website: Yes ✓' : 'Website: Missing ✕'}</span>
+          <span class="px-2.5 py-1 rounded-full ${b.phone ? 'bg-emerald-500/15 text-emerald-300 border border-emerald-500/30' : 'bg-rose-500/15 text-rose-300 border border-rose-500/30'}">${b.phone ? 'Phone: Listed ✓' : 'Phone: Missing ✕'}</span>
+          <span class="px-2.5 py-1 rounded-full ${b.hasHours ? 'bg-emerald-500/15 text-emerald-300 border border-emerald-500/30' : 'bg-amber-500/15 text-amber-300 border border-amber-500/30'}">${b.hasHours ? 'Hours: Set ✓' : 'Hours: Missing ✕'}</span>
+        `;
+
+        // Live Stat Tiles
+        document.getElementById('stat-rating').textContent = b.rating ? `${b.rating} ★` : "None";
+        document.getElementById('stat-reviews').textContent = (b.reviewCount !== undefined && b.reviewCount !== null) ? b.reviewCount : 0;
+        document.getElementById('stat-photos').textContent = b.photoCount ? `${b.photoCount}+` : "0";
+        document.getElementById('stat-missed').textContent = a.estimatedMissedInquiries || "10–25";
 
         // Ring Animation
         const ring = document.getElementById('score-ring');
@@ -433,15 +577,19 @@
         // Gaps list
         const gapsList = document.getElementById('gaps-list');
         document.getElementById('gap-count').textContent = a.gaps.length;
-        gapsList.innerHTML = a.gaps.map((g, i) => `
-          <div class="p-4 rounded-xl border border-white/10 bg-[#0b0b0f] flex items-start gap-3">
-            <span class="w-6 h-6 rounded-full ${g.severity === 'high' ? 'bg-rose-500/15 border-rose-500/30 text-rose-300' : 'bg-amber-500/15 border-amber-500/30 text-amber-300'} border text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">${i + 1}</span>
-            <div>
-              <p class="text-sm font-semibold text-white">${g.title}</p>
-              <p class="text-xs text-gray-400 mt-0.5 leading-relaxed">${g.desc}</p>
+        if (a.gaps.length === 0) {
+          gapsList.innerHTML = `<div class="p-4 rounded-xl border border-emerald-500/30 bg-emerald-500/10 text-sm text-emerald-200">Great profile! Focus on scaling with paid local ads and weekly content.</div>`;
+        } else {
+          gapsList.innerHTML = a.gaps.map((g, i) => `
+            <div class="p-4 rounded-xl border border-white/10 bg-[#0b0b0f] flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full ${g.severity === 'high' ? 'bg-rose-500/15 border-rose-500/30 text-rose-300' : 'bg-amber-500/15 border-amber-500/30 text-amber-300'} border text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">${i + 1}</span>
+              <div class="min-w-0">
+                <p class="text-sm font-semibold text-white break-words">${g.title}</p>
+                <p class="text-xs text-gray-400 mt-0.5 leading-relaxed">${g.desc}</p>
+              </div>
             </div>
-          </div>
-        `).join('');
+          `).join('');
+        }
 
         // Reset Lock
         gapsList.classList.add('blur-sm', 'select-none', 'pointer-events-none');
@@ -454,17 +602,17 @@
         const passedList = document.getElementById('passed-list');
         if (a.passed && a.passed.length > 0) {
           passedBox.classList.remove('hidden');
-          passedList.innerHTML = a.passed.map(p => `<li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> ${p}</li>`).join('');
+          passedList.innerHTML = a.passed.map(p => `<li class="flex items-center gap-2 break-words"><span class="text-emerald-400 shrink-0">✓</span> <span>${p}</span></li>`).join('');
         } else {
           passedBox.classList.add('hidden');
         }
 
         // Maps link & WhatsApp CTA
         const mapsLink = document.getElementById('maps-open-link');
-        mapsLink.href = b.mapsUrl || b.googleMapsUri || rawInput;
+        mapsLink.href = b.mapsUrl || rawInput;
         mapsLink.style.display = 'inline';
 
-        const waMsg = `Hi Oparth Digital Team, I ran the GMB & AI Audit for *${b.name}*.\nLink: ${b.mapsUrl || rawInput}\nScore Preview: ${a.score}/100\nPlease send my detailed manual review & screenshot.`;
+        const waMsg = `Hi Oparth Digital Team, I ran the live GMB & AI Audit for *${b.name}*.\nScore: ${a.score}/100\nRating: ${b.rating}★ (${b.reviewCount} reviews)\nWebsite: ${b.website ? 'Yes' : 'Missing'}\nGaps Found: ${a.gaps.length}\nCan you help us fix these?`;
         document.getElementById('wa-cta').href = `https://wa.me/917667933664?text=${encodeURIComponent(waMsg)}`;
       }
 

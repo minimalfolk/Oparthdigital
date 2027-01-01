@@ -10,27 +10,27 @@
     <meta name="theme-color" content="#070709" />
 
     <!-- Primary Search Engine SEO Meta Tags -->
-    <title>Oparth — Google Maps Top 3, AI Search & WhatsApp Lead Systems</title>
-    <meta name="title" content="Oparth — Get More Walk-Ins, Calls & WhatsApp Leads" />
-    <meta name="description" content="Oparth is a growth agency in Bihar, India helping clinics, gyms, coaching centers, and local businesses get more calls and walk-ins via Google Maps Top 3, AI Search (AEO/GEO), and WhatsApp lead systems." />
-    <meta name="keywords" content="Oparth, growth agency Bihar, Local SEO India, Google Maps ranking, AEO agency India, AI search optimization, WhatsApp lead system, Meta ads for clinics, free SEO audit tool" />
-    <meta name="author" content="Oparth" />
+    <title>Oparth Digital — Google Maps Top 3, AI Search & WhatsApp Lead Systems</title>
+    <meta name="title" content="Oparth Digital — Get More Walk-Ins, Calls & WhatsApp Leads" />
+    <meta name="description" content="Oparth Digital is a growth agency in Bihar, India helping clinics, gyms, coaching centers, and local businesses get more calls and walk-ins via Google Maps Top 3, AI Search (AEO/GEO), and WhatsApp lead systems." />
+    <meta name="keywords" content="Oparth Digital, digital marketing agency Bihar, Local SEO India, Google Maps ranking, AEO agency India, AI search optimization, WhatsApp lead system, Meta ads for clinics, GMB audit" />
+    <meta name="author" content="Oparth Digital" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <link rel="canonical" href="https://oparth.in/" />
 
     <!-- Open Graph / WhatsApp Preview -->
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Oparth" />
+    <meta property="og:site_name" content="Oparth Digital" />
     <meta property="og:url" content="https://oparth.in/" />
-    <meta property="og:title" content="Oparth — Get More Calls & Walk-Ins from Google & AI" />
-    <meta property="og:description" content="Helping clinics, coaching centers, gyms & growing brands across India turn Google Maps, AI Search, and Meta Ads into daily WhatsApp inquiries. Free 60-sec scorecard inside." />
+    <meta property="og:title" content="Oparth Digital — Get More Calls & Walk-Ins from Google & AI" />
+    <meta property="og:description" content="Helping clinics, coaching centers, gyms & growing brands across India turn Google Maps, AI Search, and Meta Ads into daily WhatsApp inquiries." />
 
     <!-- Structured Data / JSON-LD -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "ProfessionalService",
-      "name": "Oparth",
+      "name": "Oparth Digital",
       "url": "https://oparth.in/",
       "description": "Local SEO, Google Maps Top 3 optimization, AI Search Visibility (AEO/GEO), Meta Ads, and WhatsApp lead systems for growing businesses across India.",
       "telephone": "+91-7667933664",
@@ -92,9 +92,6 @@
       .faq-item.open .faq-icon {
         transform: rotate(45deg);
       }
-      input[type="range"] {
-        accent-color: #6366f1;
-      }
       /* Minimalist Hamburger Morph */
       .ham-line {
         transition: transform 0.25s ease, opacity 0.2s ease;
@@ -106,6 +103,11 @@
       .menu-open .ham-bot {
         transform: translateY(-3.5px) rotate(-45deg);
       }
+      /* Only glow when actively tapped or viewing section */
+      .nav-active {
+        color: #818cf8 !important;
+        font-weight: 600;
+      }
     </style>
   </head>
 
@@ -113,27 +115,28 @@
 
     <!-- Minimalist Floating Header -->
     <header class="fixed top-3 left-0 right-0 z-50 px-4">
-      <div class="max-w-5xl mx-auto h-14 px-5 rounded-full border border-white/10 bg-[#0b0b0f]/80 backdrop-blur-xl flex items-center justify-between shadow-lg shadow-black/40">
+      <div class="max-w-5xl mx-auto h-14 px-5 rounded-full border border-white/10 bg-[#0b0b0f]/85 backdrop-blur-xl flex items-center justify-between shadow-lg shadow-black/40">
         
-        <!-- Brand Logo: Clean Bold Oparth -->
-        <a href="#home" class="text-xl font-extrabold text-white tracking-tight leading-none select-none">
-          Oparth
+        <!-- Brand Logo: Bold Oparth + Cursive Digital -->
+        <a href="#home" class="flex items-baseline gap-1 tracking-tight leading-none select-none">
+          <span class="text-xl font-extrabold text-white tracking-tight">Oparth</span>
+          <span class="font-serif italic text-[22px] font-normal text-brand-400">Digital</span>
         </a>
 
-        <!-- Desktop Navigation -->
+        <!-- Desktop Navigation (No permanent glow) -->
         <nav class="hidden md:flex items-center gap-6 text-[13px] text-gray-400">
-          <a href="#solutions" class="hover:text-white transition">Solutions</a>
-          <a href="#free-tools" class="text-gray-200 hover:text-brand-400 transition font-medium">Free Audit</a>
-          <a href="#pricing" class="hover:text-white transition">Packages</a>
-          <a href="#process" class="hover:text-white transition">Process</a>
-          <a href="#founder-note" class="hover:text-white transition">Vision</a>
-          <a href="#faq" class="hover:text-white transition">FAQ</a>
+          <a href="#solutions" data-section="solutions" class="nav-link hover:text-white active:text-brand-400 transition">Solutions</a>
+          <a href="gmb-audit.html" class="hover:text-white active:text-brand-400 transition">GMB Audit</a>
+          <a href="#pricing" data-section="pricing" class="nav-link hover:text-white active:text-brand-400 transition">Packages</a>
+          <a href="#process" data-section="process" class="nav-link hover:text-white active:text-brand-400 transition">Process</a>
+          <a href="#founder-note" data-section="founder-note" class="nav-link hover:text-white active:text-brand-400 transition">Vision</a>
+          <a href="#faq" data-section="faq" class="nav-link hover:text-white active:text-brand-400 transition">FAQ</a>
         </nav>
 
         <!-- Desktop CTA + Minimalist 2-Line Hamburger -->
         <div class="flex items-center gap-3">
-          <a href="#free-tools" class="hidden sm:inline-flex px-4 py-1.5 rounded-full bg-white text-[#070709] text-xs font-semibold hover:bg-gray-200 transition">
-            Free 60s Audit
+          <a href="gmb-audit.html" class="hidden sm:inline-flex px-4 py-1.5 rounded-full bg-white text-[#070709] text-xs font-semibold hover:bg-gray-200 transition">
+            Free GMB Audit
           </a>
           <button id="menu-btn" aria-label="Toggle Menu" class="md:hidden w-9 h-9 rounded-full border border-white/10 bg-white/[0.04] flex flex-col items-center justify-center gap-[5px] hover:bg-white/10 transition">
             <span class="ham-line ham-top block w-4 h-[1.5px] bg-white rounded-full"></span>
@@ -142,32 +145,32 @@
         </div>
       </div>
 
-      <!-- Minimalist Dropdown Drawer -->
+      <!-- Minimalist Dropdown Drawer (Uniform links, glow ONLY on tap/active) -->
       <div id="mobile-menu" class="hidden md:hidden max-w-5xl mx-auto mt-2 rounded-3xl border border-white/10 bg-[#0b0b0f]/95 backdrop-blur-2xl px-6 py-6 shadow-2xl">
         <div class="space-y-1">
-          <a href="#solutions" class="mobile-link flex items-center justify-between py-2.5 text-base font-medium text-gray-200 hover:text-brand-400 transition">
+          <a href="#solutions" data-section="solutions" class="mobile-link nav-link flex items-center justify-between py-2.5 text-base font-medium text-gray-200 active:text-brand-400 hover:text-white transition">
             <span>Solutions</span><span class="text-xs text-gray-600">01</span>
           </a>
-          <a href="#free-tools" class="mobile-link flex items-center justify-between py-2.5 text-base font-semibold text-brand-400 hover:text-white transition">
-            <span>Free 60-Sec Audit</span><span class="text-xs text-brand-400/60">02</span>
+          <a href="gmb-audit.html" class="mobile-link flex items-center justify-between py-2.5 text-base font-medium text-gray-200 active:text-brand-400 hover:text-white transition">
+            <span>GMB Audit</span><span class="text-xs text-gray-600">02</span>
           </a>
-          <a href="#pricing" class="mobile-link flex items-center justify-between py-2.5 text-base font-medium text-gray-200 hover:text-brand-400 transition">
+          <a href="#pricing" data-section="pricing" class="mobile-link nav-link flex items-center justify-between py-2.5 text-base font-medium text-gray-200 active:text-brand-400 hover:text-white transition">
             <span>Packages</span><span class="text-xs text-gray-600">03</span>
           </a>
-          <a href="#process" class="mobile-link flex items-center justify-between py-2.5 text-base font-medium text-gray-200 hover:text-brand-400 transition">
+          <a href="#process" data-section="process" class="mobile-link nav-link flex items-center justify-between py-2.5 text-base font-medium text-gray-200 active:text-brand-400 hover:text-white transition">
             <span>How It Works</span><span class="text-xs text-gray-600">04</span>
           </a>
-          <a href="#founder-note" class="mobile-link flex items-center justify-between py-2.5 text-base font-medium text-gray-200 hover:text-brand-400 transition">
+          <a href="#founder-note" data-section="founder-note" class="mobile-link nav-link flex items-center justify-between py-2.5 text-base font-medium text-gray-200 active:text-brand-400 hover:text-white transition">
             <span>Founder's Note</span><span class="text-xs text-gray-600">05</span>
           </a>
-          <a href="#contact" class="mobile-link flex items-center justify-between py-2.5 text-base font-medium text-gray-200 hover:text-brand-400 transition">
+          <a href="#contact" data-section="contact" class="mobile-link nav-link flex items-center justify-between py-2.5 text-base font-medium text-gray-200 active:text-brand-400 hover:text-white transition">
             <span>Contact Us</span><span class="text-xs text-gray-600">06</span>
           </a>
         </div>
 
         <div class="pt-5 mt-4 border-t border-white/10 grid grid-cols-2 gap-3">
           <a href="tel:+917667933664" class="text-center py-2.5 rounded-full bg-white text-[#070709] text-xs font-semibold">Call Team</a>
-          <a href="https://wa.me/917667933664?text=Hi%20Oparth%20Team%2C%20I%20want%20a%20free%2060-second%20audit%20for%20my%20business." target="_blank" rel="noopener noreferrer" class="text-center py-2.5 rounded-full bg-brand-500 text-white text-xs font-semibold">WhatsApp</a>
+          <a href="https://wa.me/917667933664?text=Hi%20Oparth%20Digital%20Team%2C%20baat%20karni%20hai%20business%20growth%20ke%20baare%20mein." target="_blank" rel="noopener noreferrer" class="text-center py-2.5 rounded-full bg-brand-500 text-white text-xs font-semibold">WhatsApp</a>
         </div>
       </div>
     </header>
@@ -187,15 +190,15 @@
         </h1>
 
         <p class="text-gray-400 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed mb-8">
-          Our team helps growing businesses rank in the <strong class="text-gray-200">Google Maps Top 3</strong>, show up when customers ask <strong class="text-gray-200">ChatGPT & Google AI</strong>, and turn searches into direct WhatsApp inquiries.
+          No gyaan, sirf kaam. Our team puts growing businesses in the <strong class="text-gray-200">Google Maps Top 3</strong>, gets them recommended on <strong class="text-gray-200">ChatGPT & Google AI</strong>, and turns searches into direct inquiries.
         </p>
 
         <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10">
-          <a href="#free-tools" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-brand-500 hover:bg-brand-600 text-white font-semibold text-sm transition shadow-lg shadow-brand-500/25">
-            Run Free 60-Second Audit →
+          <a href="gmb-audit.html" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-brand-500 hover:bg-brand-600 text-white font-semibold text-sm transition shadow-lg shadow-brand-500/25">
+            Apna Business Check Karo →
           </a>
-          <a href="https://wa.me/917667933664?text=Hi%20Oparth%20Team%2C%20we%20want%20to%20get%20more%20calls%20and%20WhatsApp%20leads%20for%20our%20business." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-7 py-3.5 rounded-full border border-white/15 bg-white/5 hover:bg-white/10 text-gray-100 font-semibold text-sm transition">
-            Chat With Our Team
+          <a href="https://wa.me/917667933664?text=Hi%20Oparth%20Digital%20Team%2C%20we%20want%20to%20get%20more%20calls%20and%20WhatsApp%20leads." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-7 py-3.5 rounded-full border border-white/15 bg-white/5 hover:bg-white/10 text-gray-100 font-semibold text-sm transition">
+            Seedha Baat Karo (WhatsApp)
           </a>
         </div>
 
@@ -235,153 +238,22 @@
       </div>
     </section>
 
-    <!-- Free Interactive Tools Section -->
-    <section id="free-tools" class="py-20 md:py-28 px-5 border-b border-white/10 bg-white/[0.01]">
-      <div class="max-w-4xl mx-auto">
-        <div class="text-center max-w-2xl mx-auto mb-10">
-          <p class="text-xs uppercase tracking-widest text-brand-400 font-semibold mb-3">Free 60-Second Audit Tools</p>
-          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-3">
-            See why customers pick your <span class="font-serif italic font-normal text-brand-400">competitor</span>
-          </h2>
-          <p class="text-sm sm:text-base text-gray-400">Check your Google + AI Search readiness in 60 seconds, or estimate your paid ad returns before spending a rupee.</p>
-        </div>
-
-        <!-- Tool Switcher Tabs -->
-        <div class="flex justify-center mb-8">
-          <div class="inline-flex p-1 rounded-full border border-white/10 bg-white/5">
-            <button id="tab-seo" class="tool-tab px-5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-brand-500 text-white transition">
-              Google + AI Scorecard
-            </button>
-            <button id="tab-roi" class="tool-tab px-5 py-2 rounded-full text-xs sm:text-sm font-semibold text-gray-300 hover:text-white transition">
-              Ad ROI Calculator
-            </button>
+    <!-- Dedicated GMB & AI Audit Promo Card (Links to gmb-audit.html) -->
+    <section class="py-16 md:py-20 px-5 border-b border-white/10 bg-white/[0.01]">
+      <div class="max-w-5xl mx-auto">
+        <div class="glass-card rounded-3xl p-7 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-8 border-brand-500/25">
+          <div class="text-center md:text-left max-w-xl">
+            <p class="text-xs uppercase tracking-widest text-brand-400 font-semibold mb-2">Free Diagnostic Tool</p>
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mb-3">
+              Customer kisi aur ko call kar raha hai? <span class="font-serif italic font-normal text-brand-400">Dekho kyun.</span>
+            </h2>
+            <p class="text-sm text-gray-400 leading-relaxed">
+              Run our free GMB & AI Visibility Audit to check your star rating, review velocity, NAP consistency, and missing AI Q&A signals—and see how many calls are slipping away every month.
+            </p>
           </div>
-        </div>
-
-        <!-- Tool 1: Local SEO + AI Search Scorecard -->
-        <div id="panel-seo" class="glass-card rounded-3xl p-6 sm:p-9">
-          <div class="mb-6">
-            <label class="block text-xs text-gray-400 mb-1.5">Your Business Name (optional)</label>
-            <input id="seo-biz-name" type="text" placeholder="e.g. City Dental Clinic" class="w-full sm:max-w-sm px-4 py-2.5 rounded-xl bg-white/5 border border-white/10 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-brand-500" />
-          </div>
-
-          <p class="text-xs uppercase tracking-wider text-gray-400 font-semibold mb-4">Check everything your business currently has:</p>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
-            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
-              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="10" />
-              <span class="text-sm text-gray-200">Verified Google Business Profile (Maps)</span>
-            </label>
-            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
-              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="15" />
-              <span class="text-sm text-gray-200">25+ recent positive Google Reviews</span>
-            </label>
-            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
-              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="10" />
-              <span class="text-sm text-gray-200">Fast, mobile-friendly website or landing page</span>
-            </label>
-            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
-              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="10" />
-              <span class="text-sm text-gray-200">Clear Call & WhatsApp inquiry buttons</span>
-            </label>
-            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-brand-500/25 bg-brand-500/[0.04] cursor-pointer hover:border-brand-500/60 transition">
-              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="15" />
-              <span class="text-sm text-gray-100"><strong class="text-brand-400">AI Search:</strong> Clear FAQs & service details for ChatGPT/Gemini answers</span>
-            </label>
-            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-brand-500/25 bg-brand-500/[0.04] cursor-pointer hover:border-brand-500/60 transition">
-              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="10" />
-              <span class="text-sm text-gray-100"><strong class="text-brand-400">AI Trust:</strong> Exact same Name, Address & Phone across online listings</span>
-            </label>
-            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
-              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="10" />
-              <span class="text-sm text-gray-200">Weekly Google Maps posts & fresh photos</span>
-            </label>
-            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
-              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="10" />
-              <span class="text-sm text-gray-200">Weekly Instagram Reels / YouTube Shorts</span>
-            </label>
-            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
-              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="10" />
-              <span class="text-sm text-gray-200">Active Meta or Google Ads bringing daily leads</span>
-            </label>
-          </div>
-
-          <div class="p-6 rounded-2xl border border-white/10 bg-[#0b0b0f] flex flex-col sm:flex-row items-center justify-between gap-6">
-            <div class="text-center sm:text-left">
-              <p class="text-xs uppercase tracking-wider text-gray-400">Your Google + AI Score</p>
-              <div class="flex items-baseline justify-center sm:justify-start gap-1 mt-1">
-                <span id="seo-score-num" class="text-4xl sm:text-5xl font-extrabold text-brand-400">0</span>
-                <span class="text-gray-500 text-lg font-bold">/ 100</span>
-              </div>
-              <p id="seo-score-verdict" class="text-sm text-gray-300 mt-1">Check the items above to see where you're losing leads.</p>
-            </div>
-            <button id="seo-wa-btn" type="button" class="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white text-[#070709] hover:bg-gray-200 font-semibold text-sm transition whitespace-nowrap">
-              Fix My Gaps on WhatsApp →
-            </button>
-          </div>
-        </div>
-
-        <!-- Tool 2: Ad Spend & ROI Calculator -->
-        <div id="panel-roi" class="hidden glass-card rounded-3xl p-6 sm:p-9">
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-            <div class="space-y-6">
-              <div>
-                <div class="flex justify-between text-sm mb-2">
-                  <label class="text-gray-300">Monthly Ad Budget</label>
-                  <span class="font-bold text-white">₹<span id="roi-budget-val">15,000</span></span>
-                </div>
-                <input id="roi-budget" type="range" min="5000" max="100000" step="5000" value="15000" class="w-full" />
-              </div>
-
-              <div>
-                <div class="flex justify-between text-sm mb-2">
-                  <label class="text-gray-300">Estimated Cost Per Lead (CPL)</label>
-                  <span class="font-bold text-white">₹<span id="roi-cpl-val">150</span></span>
-                </div>
-                <input id="roi-cpl" type="range" min="50" max="1000" step="25" value="150" class="w-full" />
-              </div>
-
-              <div>
-                <div class="flex justify-between text-sm mb-2">
-                  <label class="text-gray-300">Avg. Value Per Customer</label>
-                  <span class="font-bold text-white">₹<span id="roi-price-val">2,000</span></span>
-                </div>
-                <input id="roi-price" type="range" min="500" max="25000" step="500" value="2000" class="w-full" />
-              </div>
-
-              <div>
-                <div class="flex justify-between text-sm mb-2">
-                  <label class="text-gray-300">Lead-to-Sale Conversion Rate</label>
-                  <span class="font-bold text-white"><span id="roi-conv-val">20</span>%</span>
-                </div>
-                <input id="roi-conv" type="range" min="5" max="50" step="5" value="20" class="w-full" />
-              </div>
-            </div>
-
-            <div class="p-6 rounded-2xl border border-white/10 bg-[#0b0b0f] space-y-5">
-              <div class="grid grid-cols-2 gap-4 text-center">
-                <div class="p-3 rounded-xl bg-white/[0.03] border border-white/5">
-                  <p class="text-xs text-gray-400">Est. Monthly Leads</p>
-                  <p id="roi-leads-out" class="text-2xl font-bold text-white mt-1">100</p>
-                </div>
-                <div class="p-3 rounded-xl bg-white/[0.03] border border-white/5">
-                  <p class="text-xs text-gray-400">Est. New Customers</p>
-                  <p id="roi-sales-out" class="text-2xl font-bold text-white mt-1">20</p>
-                </div>
-              </div>
-
-              <div class="text-center p-4 rounded-xl bg-brand-500/10 border border-brand-500/30">
-                <p class="text-xs uppercase tracking-wider text-brand-400 font-semibold">Projected Monthly Revenue</p>
-                <p id="roi-rev-out" class="text-3xl sm:text-4xl font-extrabold text-white mt-1">₹40,000</p>
-                <p class="text-xs text-gray-400 mt-1">Approx. <span id="roi-roas-out" class="text-emerald-400 font-semibold">2.7x</span> return on ad spend (estimate)</p>
-              </div>
-
-              <button id="roi-wa-btn" type="button" class="w-full py-3.5 rounded-full bg-white text-[#070709] hover:bg-gray-200 font-semibold text-sm transition">
-                Discuss This Ad Plan →
-              </button>
-              <p class="text-[11px] text-gray-500 text-center">Projections are rough estimates and vary by niche, offer, and location.</p>
-            </div>
-          </div>
+          <a href="gmb-audit.html" class="w-full md:w-auto text-center px-8 py-4 rounded-full bg-white text-[#070709] hover:bg-gray-200 font-bold text-sm transition whitespace-nowrap shadow-lg">
+            Free GMB Audit Chalao →
+          </a>
         </div>
       </div>
     </section>
@@ -436,7 +308,7 @@
       <div class="max-w-6xl mx-auto">
         <div class="text-center max-w-2xl mx-auto mb-14">
           <p class="text-xs uppercase tracking-widest text-brand-400 font-semibold mb-3">Simple Packages</p>
-          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-3">Clear plans, <span class="font-serif italic font-normal text-brand-400">no hidden fees</span></h2>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-3">Seedha pricing, <span class="font-serif italic font-normal text-brand-400">no hidden fees</span></h2>
           <p class="text-sm sm:text-base text-gray-400">Start small with Google Maps + AI visibility, then scale into paid ads once the inquiries start flowing.</p>
         </div>
 
@@ -454,8 +326,8 @@
               <li>• Weekly Maps posts & photo updates</li>
               <li>• Direct WhatsApp reporting</li>
             </ul>
-            <a href="https://wa.me/917667933664?text=Hi%20Oparth%20Team%2C%20I'm%20interested%20in%20the%20Starter%20(%E2%82%B94%2C999%2Fmo)%20Maps%20%2B%20AI%20Visibility%20plan." target="_blank" rel="noopener noreferrer" class="w-full text-center py-3 rounded-full border border-white/15 bg-white/5 hover:bg-white/10 text-sm font-semibold transition">
-              Start With Starter
+            <a href="https://wa.me/917667933664?text=Hi%20Oparth%20Digital%20Team%2C%20I'm%20interested%20in%20the%20Starter%20(%E2%82%B94%2C999%2Fmo)%20Maps%20%2B%20AI%20Visibility%20plan." target="_blank" rel="noopener noreferrer" class="w-full text-center py-3 rounded-full border border-white/15 bg-white/5 hover:bg-white/10 text-sm font-semibold transition">
+              Starter Se Shuru Karo
             </a>
           </div>
 
@@ -473,8 +345,8 @@
               <li>• High-converting one-page lead site</li>
               <li>• Competitor tracking & monthly review</li>
             </ul>
-            <a href="https://wa.me/917667933664?text=Hi%20Oparth%20Team%2C%20I'm%20interested%20in%20the%20Growth%20(%E2%82%B99%2C999%2Fmo)%20Lead%20Engine%20plan." target="_blank" rel="noopener noreferrer" class="w-full text-center py-3 rounded-full bg-brand-500 hover:bg-brand-600 text-white text-sm font-semibold transition shadow-lg shadow-brand-500/25">
-              Choose Growth Plan
+            <a href="https://wa.me/917667933664?text=Hi%20Oparth%20Digital%20Team%2C%20I'm%20interested%20in%20the%20Growth%20(%E2%82%B99%2C999%2Fmo)%20Lead%20Engine%20plan." target="_blank" rel="noopener noreferrer" class="w-full text-center py-3 rounded-full bg-brand-500 hover:bg-brand-600 text-white text-sm font-semibold transition shadow-lg shadow-brand-500/25">
+              Growth Plan Lock Karo →
             </a>
           </div>
 
@@ -491,8 +363,8 @@
               <li>• Full lead tracking & CPL optimization</li>
               <li>• Dedicated strategy team support</li>
             </ul>
-            <a href="https://wa.me/917667933664?text=Hi%20Oparth%20Team%2C%20I%20want%20to%20discuss%20the%20Scale%20(Paid%20Ads%20%2B%20Funnel)%20plan." target="_blank" rel="noopener noreferrer" class="w-full text-center py-3 rounded-full border border-white/15 bg-white/5 hover:bg-white/10 text-sm font-semibold transition">
-              Request Custom Quote
+            <a href="https://wa.me/917667933664?text=Hi%20Oparth%20Digital%20Team%2C%20I%20want%20to%20discuss%20the%20Scale%20(Paid%20Ads%20%2B%20Funnel)%20plan." target="_blank" rel="noopener noreferrer" class="w-full text-center py-3 rounded-full border border-white/15 bg-white/5 hover:bg-white/10 text-sm font-semibold transition">
+              Custom Quote Lo
             </a>
           </div>
         </div>
@@ -505,13 +377,13 @@
       <div class="max-w-5xl mx-auto">
         <div class="text-center mb-14">
           <p class="text-xs uppercase tracking-widest text-brand-400 font-semibold mb-3">How We Work</p>
-          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Live in 7 days. Simple & transparent.</h2>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">7 din mein live. Simple & transparent.</h2>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div class="p-6 rounded-2xl border border-white/10 bg-[#0b0b0f]">
             <span class="text-xs font-semibold text-brand-400">STEP 1</span>
-            <h3 class="text-lg font-bold mt-2 mb-2">60-Second Audit</h3>
+            <h3 class="text-lg font-bold mt-2 mb-2">GMB & AI Audit</h3>
             <p class="text-sm text-gray-400">We compare your Google Maps & AI search presence against your top competitors and map out the exact gaps.</p>
           </div>
           <div class="p-6 rounded-2xl border border-white/10 bg-[#0b0b0f]">
@@ -537,13 +409,13 @@
             Building clarity in a noisy <span class="font-serif italic font-normal text-brand-400">digital world</span>
           </h2>
           <p class="text-gray-300 text-base leading-relaxed max-w-2xl mb-4">
-            Most agencies hide behind confusing terms like "impressions," "reach," and complicated dashboards. We started <strong class="text-white">Oparth</strong> with a simple vision: replace fluff with clean, measurable systems that actually move the needle for real businesses.
+            Most agencies hide behind confusing terms like "impressions," "reach," and complicated dashboards. We started <strong class="text-white">Oparth <span class="font-serif italic font-normal text-brand-400">Digital</span></strong> with a simple vision: replace fluff with clean, measurable systems that actually bring calls and walk-ins for real businesses.
           </p>
           <p class="text-gray-400 text-sm sm:text-base leading-relaxed max-w-2xl">
             Behind every campaign, search ranking, and WhatsApp funnel is a focused team dedicated to one outcome—making sure customers find you first on Google and AI, trust you instantly, and reach out directly.
           </p>
           <div class="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <p class="text-sm font-semibold text-gray-200">— Team Oparth</p>
+            <p class="text-sm font-semibold text-gray-200">— Team Oparth Digital</p>
             <div class="flex flex-wrap items-center justify-center gap-4 text-sm">
               <a href="tel:+917667933664" class="text-brand-400 hover:text-white transition font-medium">+91 76679 33664</a>
               <span class="text-white/20 hidden sm:inline">|</span>
@@ -559,7 +431,7 @@
       <div class="max-w-3xl mx-auto">
         <div class="text-center mb-12">
           <p class="text-xs uppercase tracking-widest text-brand-400 font-semibold mb-3">FAQ</p>
-          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Common Questions</h2>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Seedhe Sawaal, Clear Jawaab</h2>
         </div>
 
         <div class="space-y-4">
@@ -589,7 +461,7 @@
               <span class="faq-icon text-xl text-brand-400 transition-transform duration-200">+</span>
             </div>
             <div class="faq-content">
-              <p class="text-sm text-gray-400 pt-3">Yes—based in Bihar, India, our team works remotely with clinics, gyms, coaching institutes, and growing brands across the country over WhatsApp and calls.</p>
+              <p class="text-sm text-gray-400 pt-3">Bilkul—based in Bihar, India, our team works remotely with clinics, gyms, coaching institutes, and growing brands across the country over WhatsApp and calls.</p>
             </div>
           </div>
         </div>
@@ -602,9 +474,9 @@
         <div class="text-center mb-10">
           <p class="text-xs uppercase tracking-widest text-brand-400 font-semibold mb-3">Let's Talk</p>
           <h2 class="text-3xl sm:text-5xl font-bold tracking-tight mb-4">
-            Ready to outrank your <span class="font-serif italic font-normal text-brand-400">competitors</span>?
+            Chalo business ko <span class="font-serif italic font-normal text-brand-400">next level</span> le chalte hain
           </h2>
-          <p class="text-gray-400 text-sm sm:text-base">Send your business name directly to our team on WhatsApp for a free 60-second audit.</p>
+          <p class="text-gray-400 text-sm sm:text-base">Send your business details directly to our team on WhatsApp—no spam, seedha action plan.</p>
         </div>
 
         <form id="whatsapp-form" class="glass-card rounded-3xl p-6 sm:p-8 space-y-4 mb-8">
@@ -621,7 +493,7 @@
                 <option value="Meta / Google Ads">Meta / Google Ads</option>
                 <option value="Fast Lead Website">Fast Lead Website</option>
                 <option value="Reels & Brand Content">Reels & Brand Content</option>
-                <option value="Free 60-Second Audit">Free 60-Second Audit</option>
+                <option value="Free GMB Audit">Free GMB Audit</option>
               </select>
             </div>
           </div>
@@ -630,7 +502,7 @@
             <textarea id="lead-message" rows="3" placeholder="Tell us about your business and growth goal..." class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-brand-500"></textarea>
           </div>
           <button type="submit" class="w-full py-3.5 rounded-full bg-brand-500 hover:bg-brand-600 text-white font-semibold text-sm transition shadow-lg shadow-brand-500/20">
-            Get My Free Audit on WhatsApp →
+            WhatsApp Pe Bhejo →
           </button>
         </form>
 
@@ -647,16 +519,65 @@
       </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="border-t border-white/10 py-8 px-5 text-center text-xs text-gray-500">
-      <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-        <p>© 2027 <span class="text-white font-bold">Oparth</span>. All rights reserved.</p>
-        <p>Bihar, India</p>
+    <!-- Multi-Column Brand Footer (Matches gmb-audit.html) -->
+    <footer class="border-t border-white/10 bg-[#050507] pt-14 pb-10 px-5 text-sm">
+      <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
+          <!-- Col 1: Brand -->
+          <div class="col-span-2 md:col-span-1">
+            <a href="#home" class="flex items-baseline gap-1 tracking-tight leading-none">
+              <span class="text-xl font-extrabold text-white">Oparth</span>
+              <span class="font-serif italic text-[22px] font-normal text-brand-400">Digital</span>
+            </a>
+            <p class="text-xs text-gray-400 mt-3 leading-relaxed max-w-xs">
+              Google Maps Top 3, AI Search (AEO) visibility, and WhatsApp lead systems for growing businesses across India.
+            </p>
+            <p class="text-xs text-gray-500 mt-4">Bihar, India</p>
+          </div>
+
+          <!-- Col 2: Services -->
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-gray-200 mb-3">Solutions</p>
+            <ul class="space-y-2.5 text-xs text-gray-400">
+              <li><a href="#solutions" class="hover:text-white transition">Google Maps Top 3</a></li>
+              <li><a href="#solutions" class="hover:text-white transition">AI Search (AEO)</a></li>
+              <li><a href="#solutions" class="hover:text-white transition">WhatsApp Lead Systems</a></li>
+              <li><a href="#solutions" class="hover:text-white transition">Meta & Google Ads</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 3: Tools -->
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-gray-200 mb-3">Tools</p>
+            <ul class="space-y-2.5 text-xs text-gray-400">
+              <li><a href="gmb-audit.html" class="hover:text-white transition">GMB & AI Audit</a></li>
+              <li><a href="#pricing" class="hover:text-white transition">Packages & Pricing</a></li>
+              <li><a href="#process" class="hover:text-white transition">How It Works</a></li>
+              <li><a href="#faq" class="hover:text-white transition">FAQ</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 4: Company -->
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-gray-200 mb-3">Company</p>
+            <ul class="space-y-2.5 text-xs text-gray-400">
+              <li><a href="#founder-note" class="hover:text-white transition">About / Vision</a></li>
+              <li><a href="#contact" class="hover:text-white transition">Contact Team</a></li>
+              <li><a href="tel:+917667933664" class="hover:text-white transition">+91 76679 33664</a></li>
+              <li><a href="mailto:paritosh10aman@gmail.com" class="hover:text-white transition break-all">paritosh10aman@gmail.com</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-500">
+          <p>© 2027 <span class="text-white font-bold">Oparth</span>. All rights reserved.</p>
+          <p>Bihar, India • Serving Brands Nationwide</p>
+        </div>
       </div>
     </footer>
 
     <!-- Floating WhatsApp Button -->
-    <a href="https://wa.me/917667933664?text=Hi%20Oparth%20Team%2C%20I%20want%20a%20free%2060-second%20audit%20for%20my%20business." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-40 px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold shadow-lg shadow-emerald-500/30 transition flex items-center gap-2">
+    <a href="https://wa.me/917667933664?text=Hi%20Oparth%20Digital%20Team%2C%20baat%20karni%20hai%20business%20growth%20ke%20baare%20mein." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-40 px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold shadow-lg shadow-emerald-500/30 transition flex items-center gap-2">
       <span>WhatsApp</span>
     </a>
 
@@ -685,100 +606,22 @@
         });
       });
 
-      // Free Tools Tab Switcher
-      const tabSeo = document.getElementById('tab-seo');
-      const tabRoi = document.getElementById('tab-roi');
-      const panelSeo = document.getElementById('panel-seo');
-      const panelRoi = document.getElementById('panel-roi');
+      // Scroll-spy: only highlight the nav link for the section currently on screen
+      const sections = document.querySelectorAll('section[id]');
+      const navLinks = document.querySelectorAll('.nav-link');
 
-      function switchTab(activeTab) {
-        if (activeTab === 'seo') {
-          tabSeo.classList.add('bg-brand-500', 'text-white');
-          tabSeo.classList.remove('text-gray-300');
-          tabRoi.classList.remove('bg-brand-500', 'text-white');
-          tabRoi.classList.add('text-gray-300');
-          panelSeo.classList.remove('hidden');
-          panelRoi.classList.add('hidden');
-        } else {
-          tabRoi.classList.add('bg-brand-500', 'text-white');
-          tabRoi.classList.remove('text-gray-300');
-          tabSeo.classList.remove('bg-brand-500', 'text-white');
-          tabSeo.classList.add('text-gray-300');
-          panelRoi.classList.remove('hidden');
-          panelSeo.classList.add('hidden');
-        }
-      }
-      tabSeo.addEventListener('click', () => switchTab('seo'));
-      tabRoi.addEventListener('click', () => switchTab('roi'));
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const id = entry.target.getAttribute('id');
+            navLinks.forEach(link => {
+              link.classList.toggle('nav-active', link.dataset.section === id);
+            });
+          }
+        });
+      }, { rootMargin: '-40% 0px -50% 0px', threshold: 0 });
 
-      // Tool 1: Google + AI Scorecard Logic
-      const seoChecks = document.querySelectorAll('.seo-check');
-      const seoScoreNum = document.getElementById('seo-score-num');
-      const seoVerdict = document.getElementById('seo-score-verdict');
-
-      function updateSeoScore() {
-        let total = 0;
-        seoChecks.forEach(cb => { if (cb.checked) total += parseInt(cb.value, 10); });
-        seoScoreNum.textContent = total;
-        if (total === 0) {
-          seoVerdict.textContent = "Check the items above to see where you're losing leads.";
-        } else if (total < 40) {
-          seoVerdict.textContent = "Critical gap: competitors are likely capturing most of your Google & AI searches.";
-        } else if (total < 75) {
-          seoVerdict.textContent = "Good start, but fixing a few gaps can noticeably boost your daily calls.";
-        } else {
-          seoVerdict.textContent = "Strong setup! Now focus on scaling with Meta/Google Ads.";
-        }
-      }
-      seoChecks.forEach(cb => cb.addEventListener('change', updateSeoScore));
-
-      document.getElementById('seo-wa-btn').addEventListener('click', () => {
-        const biz = document.getElementById('seo-biz-name').value.trim();
-        const score = seoScoreNum.textContent;
-        const msg = `Hi Oparth Team, I scored ${score}/100 on the Google + AI Scorecard${biz ? ' for ' + biz : ''}. Can you help us fix the gaps?`;
-        window.open(`https://wa.me/917667933664?text=${encodeURIComponent(msg)}`, '_blank');
-      });
-
-      // Tool 2: Ad ROI Calculator Logic
-      const roiBudget = document.getElementById('roi-budget');
-      const roiCpl = document.getElementById('roi-cpl');
-      const roiPrice = document.getElementById('roi-price');
-      const roiConv = document.getElementById('roi-conv');
-
-      function formatINR(num) {
-        return Math.round(num).toLocaleString('en-IN');
-      }
-
-      function updateRoi() {
-        const budget = parseInt(roiBudget.value, 10);
-        const cpl = parseInt(roiCpl.value, 10);
-        const price = parseInt(roiPrice.value, 10);
-        const conv = parseInt(roiConv.value, 10);
-
-        document.getElementById('roi-budget-val').textContent = formatINR(budget);
-        document.getElementById('roi-cpl-val').textContent = formatINR(cpl);
-        document.getElementById('roi-price-val').textContent = formatINR(price);
-        document.getElementById('roi-conv-val').textContent = conv;
-
-        const leads = Math.floor(budget / cpl);
-        const sales = Math.floor(leads * (conv / 100));
-        const rev = sales * price;
-        const roas = budget > 0 ? (rev / budget).toFixed(1) : '0.0';
-
-        document.getElementById('roi-leads-out').textContent = formatINR(leads);
-        document.getElementById('roi-sales-out').textContent = formatINR(sales);
-        document.getElementById('roi-rev-out').textContent = '₹' + formatINR(rev);
-        document.getElementById('roi-roas-out').textContent = roas + 'x';
-      }
-      [roiBudget, roiCpl, roiPrice, roiConv].forEach(el => el.addEventListener('input', updateRoi));
-      updateRoi();
-
-      document.getElementById('roi-wa-btn').addEventListener('click', () => {
-        const budget = formatINR(parseInt(roiBudget.value, 10));
-        const rev = document.getElementById('roi-rev-out').textContent;
-        const msg = `Hi Oparth Team, I used the Ad ROI Calculator (Budget: ₹${budget}/mo, Est. Revenue: ${rev}). I'd like to discuss an ad strategy.`;
-        window.open(`https://wa.me/917667933664?text=${encodeURIComponent(msg)}`, '_blank');
-      });
+      sections.forEach(sec => observer.observe(sec));
 
       // WhatsApp Lead Form
       document.getElementById('whatsapp-form').addEventListener('submit', (e) => {
@@ -786,7 +629,7 @@
         const name = document.getElementById('lead-name').value.trim();
         const service = document.getElementById('lead-service').value;
         const message = document.getElementById('lead-message').value.trim();
-        const text = `Hi Oparth Team, I'm ${name}. I'm interested in *${service}*.${message ? ' Details: ' + message : ''}`;
+        const text = `Hi Oparth Digital Team, I'm ${name}. I'm interested in *${service}*.${message ? ' Details: ' + message : ''}`;
         window.open(`https://wa.me/917667933664?text=${encodeURIComponent(text)}`, '_blank');
       });
     </script>
